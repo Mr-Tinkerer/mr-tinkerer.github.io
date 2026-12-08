@@ -18,3 +18,9 @@ iface ens18 inet static
     gateway 10.10.0.14
     dns-nameservers 10.10.0.14
 ```
+
+---
+
+## Storage
+
+The guest's root filesystem is ext4 on a GPT disk. The original swap partition after root was replaced with a 1 GB `/swapfile` when the disk was expanded. See [[Generic-Info/Linux-resize/Debian VM Storage Expansion on Proxmox|Debian VM Storage Expansion on Proxmox]].

@@ -8,6 +8,7 @@ tags:
   - LVM
   - XFS
   - Virtualization
+  - Linux-resize
 ---
 
 ## Overview
@@ -382,3 +383,11 @@ For a Fedora VM using LVM and XFS, increasing the virtual disk size in Proxmox i
 6. **Verification:** Confirm the resulting sizes with `df -h`, `lsblk`, `pvs`, `vgs`, and `lvs`.
 
 **The most important rule is to identify your actual disk, partition, volume group, and logical volume before running any resize commands.**
+
+---
+
+## Related Documentation
+
+- [[Generic-Info/Linux-resize/Linux-resize-glossary|Linux Resize Glossary]]: LVM, XFS, and the other terms used on this page.
+- [[Generic-Info/Linux-resize/Debian VM Storage Expansion on Proxmox|Debian VM Storage Expansion on Proxmox]]: The ext4 equivalent, with swap moved to a swapfile.
+- [[Generic-Info/Linux-resize/openSUSE Leap VM Storage Expansion on Proxmox|openSUSE Leap VM Storage Expansion on Proxmox]]: The Btrfs equivalent, with a relocated swap partition.

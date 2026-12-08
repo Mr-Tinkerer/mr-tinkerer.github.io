@@ -27,6 +27,15 @@ The libvirt and QEMU/KVM virtualization infrastructure used across multiple syst
   - [[Libvirt/VMware-migration/Pt 3, Importing-the-disk-into-libvirt|Pt 3, Importing the disk into libvirt]]
   - [[Libvirt/VMware-migration/Pt 4, Importing-vmware-snapshots-into-libvirt|Pt 4, Importing VMware snapshots into libvirt]]
 
+## Linux-resize
+
+Growing a Linux VM's root filesystem after enlarging its Proxmox virtual disk, one page per distro layout: LVM and XFS on Fedora, ext4 with a swapfile on Debian, and Btrfs with a relocated swap partition on openSUSE Leap. The procedures apply to any VM with the same layout, not only the home lab's.
+
+- [[Generic-Info/Linux-resize/Linux-resize-glossary|Glossary]]
+- [[Generic-Info/Linux-resize/Fedora VM Storage Expansion on Proxmox|Fedora VM storage expansion on Proxmox]]
+- [[Generic-Info/Linux-resize/Debian VM Storage Expansion on Proxmox|Debian VM storage expansion on Proxmox]]
+- [[Generic-Info/Linux-resize/openSUSE Leap VM Storage Expansion on Proxmox|openSUSE Leap VM storage expansion on Proxmox]]
+
 ## Llama.cpp
 
 Llama.cpp installation, build concepts, and model terminology that apply across multiple Llama.cpp instances. Note that machine-specific benchmarks and hardware tuning remain in their respective buckets.

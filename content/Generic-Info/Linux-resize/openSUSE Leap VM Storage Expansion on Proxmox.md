@@ -1,5 +1,5 @@
 ---
-title: Growing Disk on openSUSE Leap (Proxmox VM)
+title: openSUSE Leap VM Storage Expansion on Proxmox
 description: Enlarging the root filesystem of an openSUSE Leap VM after growing its virtual disk in Proxmox.
 tags:
   - openSUSE
@@ -7,6 +7,7 @@ tags:
   - Disk
   - Btrfs
   - Partition
+  - Linux-resize
 ---
 
 # Overview
@@ -262,5 +263,8 @@ Then either:
 
 # References
 
+- [[Generic-Info/Linux-resize/Linux-resize-glossary|Linux Resize Glossary]]
 - [[Homelab/Platform/Personal-VM/Opensuse/Opensuse-glossary|openSUSE Glossary]]
 - [[Homelab/Software/Proxmox/Index|Proxmox]]
+- [[Generic-Info/Linux-resize/Fedora VM Storage Expansion on Proxmox|Fedora VM Storage Expansion on Proxmox]]: The LVM and XFS equivalent
+- [[Generic-Info/Linux-resize/Debian VM Storage Expansion on Proxmox|Debian VM Storage Expansion on Proxmox]]: The same swap-after-root layout on ext4, solved with `fdisk` and a swapfile
