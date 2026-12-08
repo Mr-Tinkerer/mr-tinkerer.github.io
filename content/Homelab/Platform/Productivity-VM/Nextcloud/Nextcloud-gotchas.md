@@ -17,7 +17,8 @@ This page documents issues encountered during Nextcloud and Collabora configurat
 
 Nextcloud's admin UI flagged multiple errors and warnings after initial installation, before HTTPS and reverse-proxy trust were configured.
 
-See [security warnings screenshot](Images/nextcloud-security-setup-warnings-before-fix.png) for the Security & setup warnings panel showing incorrect forwarded-for headers and insecure HTTP access.
+![[nextcloud-security-setup-warnings-before-fix.png]]
+*The Security & setup warnings panel showing incorrect forwarded-for headers and insecure HTTP access.*
 
 ### Resolution
 

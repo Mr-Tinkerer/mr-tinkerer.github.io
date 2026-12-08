@@ -22,7 +22,8 @@ openSUSE ships with `firewalld` enabled, so a freshly deployed container's port 
 
 openSUSE ships SELinux enabled and enforcing by default:
 
-See [SELinux enforcing screenshot](Images/personal-vm-selinux-enforcing-sestatus.png) for `sestatus` showing SELinux enabled and enforcing on the Personal VM — the actual cause of a mounted config volume being unwritable, not a bug in whatever container was trying to use it.
+![[personal-vm-selinux-enforcing-sestatus.png]]
+*`sestatus` showing SELinux enabled and enforcing on the Personal VM: the actual cause of a mounted config volume being unwritable, not a bug in whatever container was trying to use it.*
 
 **Fix:** Add the `:Z` SELinux relabel suffix to the volume mount in the Podman quadlet, which lets the container write to the mounted directory under SELinux's enforcing policy.
 

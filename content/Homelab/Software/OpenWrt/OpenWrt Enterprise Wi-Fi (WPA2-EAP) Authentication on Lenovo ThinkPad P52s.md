@@ -21,13 +21,15 @@ Wi-Fi drivers must be installed before configuring enterprise authentication.
 
 The `wpa_supplicant` package is required for LuCI to present Wi-Fi encryption selection options. Without installation, the encryption selection dropdown is unavailable.
 
-See [missing package warning](Images/openwrt-missing-wpa-supplicant-package-warning.png) for the LuCI warning before Wi-Fi encryption method selection.
+![[openwrt-missing-wpa-supplicant-package-warning.png]]
+*The LuCI warning before Wi-Fi encryption method selection.*
 
 ### Authentication Failure
 
 After installing `wpa_supplicant` and configuring PEAP with `EAP-MSCHAPv2` (the only inner-method option LuCI accepts; bare `MSCHAPv2` is rejected as incompatible), every connection attempt fails immediately with a kernel-level error.
 
-See [IEEE8021X_FAILED error](Images/openwrt-ieee8021x-failed-kernel-error.png) for the `23=IEEE8021X_FAILED` error on every connection attempt.
+![[openwrt-ieee8021x-failed-kernel-error.png]]
+*The `23=IEEE8021X_FAILED` error on every connection attempt.*
 
 ### Issue Isolation
 
@@ -73,7 +75,8 @@ Override the flawed LuCI configuration generator by directly modifying the under
 
 Adjust `@wifi-iface[1]` to match the actual STA (client) interface index, verified via `uci show wireless | grep auth`.
 
-See [successful connection](Images/openwrt-connected-to-enterprise-wifi-successfully.png) for confirmation after forcing the bare `MSCHAPV2` auth value.
+![[openwrt-connected-to-enterprise-wifi-successfully.png]]
+*OpenWrt connected to the WPA2-EAP enterprise network after forcing the bare `MSCHAPV2` auth value.*
 
 ## Caveat: Web UI State Interference
 
@@ -90,4 +93,5 @@ The LuCI web interface maintains persistent state that enforces the invalid `EAP
 
 Reapply the `uci` command sequence above whenever Wi-Fi settings are modified or saved through the graphical interface.
 
-See [UI blocking screenshot](Images/openwrt-webui-blocks-changes-until-eap-mschapv2-set.png) for LuCI blocking further changes until the invalid value is restored in the UI field.
+![[openwrt-webui-blocks-changes-until-eap-mschapv2-set.png]]
+*LuCI blocking further changes until the invalid value is restored in the UI field.*

@@ -23,7 +23,8 @@ The initial plan kept the Hugo project (including `public/`, the generated stati
 
 GitHub Pages was configured to deploy from a branch, using the `site` branch's root:
 
-See [broken site after initial deploy](Images/github-pages-site-broken-after-initial-deploy.png) for the published site after the first deploy — CSS is unstyled and links point at unqualified internal paths (e.g. `/posts/Laptop-NAS`) instead of the live GitHub Pages URL.
+![[github-pages-site-broken-after-initial-deploy.png]]
+*The published site after the first deploy: CSS is unstyled and links point at unqualified internal paths (e.g. `/posts/Laptop-NAS`) instead of the live GitHub Pages URL.*
 
 **Cause:** `hugo.toml`'s `baseURL` was left at its default, commented-out placeholder value, so Hugo generated all URLs and asset paths as if the site were local. Setting `baseURL` to the real GitHub Pages URL and rebuilding fixed the *local* build, but pushing that fix did not fix the live site — the deployed `index.html` on GitHub still didn't contain the corrected URL, even though the latest commit on the `site` branch was correct and a force-push didn't help either. The `public/` directory shown inside the `main` branch on GitHub also didn't do anything when clicked, which pointed at the worktree/branch setup itself, not just the missing `baseURL`.
 
@@ -31,7 +32,8 @@ See [broken site after initial deploy](Images/github-pages-site-broken-after-ini
 
 An attempt to work around this by pointing "deploy from a branch" directly at `public/` failed — GitHub only offers two folder options for that mode:
 
-See [deploy branch folder options](Images/github-pages-deploy-branch-folder-options-root-or-docs.png) for GitHub Pages' "deploy from a branch" mode only allowing serving from the branch root or a `/docs` folder — there is no option to point at an arbitrary folder like `public/`.
+![[github-pages-deploy-branch-folder-options-root-or-docs.png]]
+*GitHub Pages' "deploy from a branch" mode only allowing serving from the branch root or a `/docs` folder: there is no option to point at an arbitrary folder like `public/`.*
 
 [Hugo's own GitHub Pages hosting guide](https://gohugo.io/host-and-deploy/host-on-github-pages/#types-of-sites) recommends GitHub Actions instead of "deploy from a branch" for exactly this reason. Switching to GitHub Actions meant:
 
@@ -40,7 +42,8 @@ See [deploy branch folder options](Images/github-pages-deploy-branch-folder-opti
 
 The workflow file is a manually maintained file — it's referenced at hugo.yaml in the site repo rather than pasted here, since it's mostly adapted from Hugo's official example and is actively maintained rather than treated as a one-off.
 
-See [fixed site after Actions deploy](Images/github-pages-site-fixed-after-actions-deploy.png) for the site rendering correctly (styling and links both working) after switching deployment to GitHub Actions.
+![[github-pages-site-fixed-after-actions-deploy.png]]
+*The site rendering correctly (styling and links both working) after switching deployment to GitHub Actions.*
 
 Once this worked, the `site` branch/worktree setup from the first attempt was no longer needed for deployment — GitHub Actions builds directly from `main` and deploys the artifact itself.
 

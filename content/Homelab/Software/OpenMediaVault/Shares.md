@@ -32,7 +32,8 @@ SMART monitoring was enabled per-disk under `Storage → S.M.A.R.T. → Settings
 - **Poll interval:** 1800 seconds
 - **Temperature alert:** Flags both a relative change (5°C) and an absolute maximum (45°C)
 
-See [SMART monitoring screenshot](Images/omv-smart-monitoring-settings.png) for S.M.A.R.T. monitoring enabled with a 1800s poll interval and 45°C maximum-temperature alert.
+![[omv-smart-monitoring-settings.png]]
+*S.M.A.R.T. monitoring enabled with a 1800s poll interval and 45°C maximum-temperature alert.*
 
 ## Extra Share for Tailscale
 

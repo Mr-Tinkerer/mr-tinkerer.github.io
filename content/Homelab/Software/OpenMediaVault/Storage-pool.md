@@ -15,13 +15,15 @@ This page covers building the RAID array and BTRFS filesystem that back the NAS'
 
 The initial plan was to give each share its own filesystem, matched to what that share needed (XFS for ISOs and AI models, BTRFS for Documents, EXT4 for PC Backups and PBS).
 
-See [original plan screenshot](Images/omv-nas-original-per-share-filesystem-plan.png) for the original per-share filesystem plan — abandoned once `cfdisk`-based manual partitioning of `/dev/md0` turned out to be more complexity than it was worth for this NAS.
+![[omv-nas-original-per-share-filesystem-plan.png]]
+*The original per-share filesystem plan: abandoned once `cfdisk`-based manual partitioning of `/dev/md0` turned out to be more complexity than it was worth for this NAS.*
 
 ## Wiping the Drives
 
 The four data drives had leftover, corrupted GPT headers from previous use. Wiping one of them through the OMV UI failed with an OMV-reported error, but the underlying wipe command actually succeeded.
 
-See [GPT wipe error screenshot](Images/gpt-wipe-restores-header-from-backup-error.png) for `sgdisk` restoring a corrupted main GPT header from its backup while wiping a drive — this made the wipe command exit non-zero and OMV surface it as an error, even though the drive ended up correctly wiped.
+![[gpt-wipe-restores-header-from-backup-error.png]]
+*`sgdisk` restoring a corrupted main GPT header from its backup while wiping a drive: this made the wipe command exit non-zero and OMV surface it as an error, even though the drive ended up correctly wiped.*
 
 ### Root Cause
 
@@ -43,13 +45,15 @@ Most data going onto this NAS is either re-downloadable or short-lived backups, 
 
 OMV only allows one filesystem per physical disk, which ruled out manually partitioning the RAID device with `cfdisk` to host multiple filesystems (one per planned share). After opening `cfdisk /dev/md0` and seeing the full unpartitioned space, planning and maintaining six separate partitions (with future resizing) was decided to be more complexity than it was worth for this NAS.
 
-See [cfdisk screenshot](Images/cfdisk-md0-manual-partition-planning-complexity.png) for the full 1.4 TiB of free space on `/dev/md0` in `cfdisk` — planning and resizing multiple manual partitions here was dropped in favor of one BTRFS filesystem with subvolumes.
+![[cfdisk-md0-manual-partition-planning-complexity.png]]
+*The full 1.4 TiB of free space on `/dev/md0` in `cfdisk`: planning and resizing multiple manual partitions here was dropped in favor of one BTRFS filesystem with subvolumes.*
 
 ### BTRFS Configuration
 
 BTRFS was chosen for native snapshot support, but BTRFS's own multi-disk RAID is still considered experimental. BTRFS runs in **Single** profile on top of the already-redundant `mdadm` RAID 5 array, rather than letting BTRFS manage redundancy itself.
 
-See [final layout screenshot](Images/omv-btrfs-single-profile-on-raid5-final-layout.png) for the final storage layout: a single BTRFS filesystem (profile: Single) on top of the mdadm-managed RAID 5 array `/dev/md0`.
+![[omv-btrfs-single-profile-on-raid5-final-layout.png]]
+*The final storage layout: a single BTRFS filesystem (profile: Single) on top of the mdadm-managed RAID 5 array `/dev/md0`.*
 
 Individual shared folders (ISOs, Documents, PC Backups, PBS, LLMs) were created as BTRFS subvolumes/paths within this one filesystem rather than as separate partitions.
 

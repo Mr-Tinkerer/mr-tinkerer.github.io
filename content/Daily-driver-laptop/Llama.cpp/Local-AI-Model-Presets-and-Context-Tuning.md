@@ -308,8 +308,3 @@ Job presets sit at the end of the file:
 | VRAM vs RAM benchmark results | [bench-laptop-results.tsv](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Homelab/Local-AI%20VM/Notes/bench-laptop-results.tsv) |
 | Max-context script | [preset_ctx_max_fit.sh](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Homelab/Local-AI%20VM/Notes/Benchmark%20Scripts/preset_ctx_max_fit.sh) |
 | Benchmark script | [bench-max-ctx.sh](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Homelab/Local-AI%20VM/Notes/Benchmark%20Scripts/bench-max-ctx.sh) |
-
----
-
-![[bench-laptop-results.tsv]]
-*VRAM versus RAM cache benchmark results showing generation slowdown when moving full KV cache to system RAM.*

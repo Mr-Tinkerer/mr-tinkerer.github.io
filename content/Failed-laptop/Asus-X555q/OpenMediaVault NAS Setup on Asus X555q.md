@@ -22,7 +22,8 @@ TrueNAS was ruled out due to minimum requirements exceeding available resources:
 - 16 GB boot device
 - Two identically-sized storage devices
 
-See [TrueNAS requirements](Images/truenas-scale-minimum-hardware-requirements.png) for the constraint that ruled it out.
+![[truenas-scale-minimum-hardware-requirements.png]]
+*TrueNAS SCALE minimum hardware requirements (8 GB RAM, 16 GB boot device, two identically sized storage devices), which the Asus X555q could not meet.*
 
 ### Selection
 
@@ -41,7 +42,8 @@ OpenMediaVault (OMV) was chosen as a lighter Debian-based NAS OS, avoiding manua
 
 Most NAS software expects the OS on a separate disk from managed storage shares.
 
-See [VM layout diagram](Images/omv-vm-two-disk-layout-diagram.png) for the two-disk configuration.
+![[omv-vm-two-disk-layout-diagram.png]]
+*Two-disk OMV VM layout: a separate OS disk and a 500 GB NAS storage disk, since NAS software expects the OS apart from managed storage.*
 
 ## Installation and Network Configuration
 
@@ -65,7 +67,8 @@ After installation, the web UI was unreachable over both HTTP and HTTPS despite 
 
 The browser (LibreWolf and Chromium tested) silently rewrote `http://` requests to `https://` without a visible redirect, while OMV's UI was not listening on HTTPS.
 
-See [LibreWolf screenshot](Images/librewolf-http-silently-upgraded-to-https-connection-refused.png) for the HTTPS upgrade behavior.
+![[librewolf-http-silently-upgraded-to-https-connection-refused.png]]
+*LibreWolf silently upgrading `http://` to `https://` and failing with connection refused, because OMV was not listening on HTTPS.*
 
 ### Resolution
 
@@ -105,7 +108,8 @@ The client device was configured with the `nfs-utils` package and the NFS client
 
 **NFS is disabled by default in OMV** even after share configuration. The service must be enabled under `Services → NFS → Settings`.
 
-See [NFS disabled screenshot](Images/omv-nfs-service-disabled-by-default.png) for the service settings.
+![[omv-nfs-service-disabled-by-default.png]]
+*OMV NFS service settings under `Services → NFS → Settings`, disabled by default even after the share is configured.*
 
 ### Mount Verification
 
@@ -115,7 +119,8 @@ With NFS enabled, the share mounted successfully from the client:
 mount -t nfs <omv-ip>:/ /mnt/OMV
 ```
 
-See [mounted share screenshot](Images/omv-nfs-share-mounted-with-restrictive-permission-bits.png) for the mounted export with `drwxrws---` permission bits owned by root.
+![[omv-nfs-share-mounted-with-restrictive-permission-bits.png]]
+*The mounted export with `drwxrws---` permission bits owned by root.*
 
 ## Permission Denied Issue
 
@@ -123,19 +128,22 @@ See [mounted share screenshot](Images/omv-nfs-share-mounted-with-restrictive-per
 
 Even after granting the client's user account read/write access, and even when `su`-ing to root on the client, access was denied:
 
-See [permission denied screenshot](Images/nfs-share-permission-denied-even-as-root.png) for the failed `cd` attempt as both normal user and root.
+![[nfs-share-permission-denied-even-as-root.png]]
+*The failed `cd` attempt as both normal user and root.*
 
 ### Root Cause
 
 The shared folder's ACL had the owning user set to `root`, blocking access regardless of permission bits. OMV's regular "Permissions" tab sets classic owner/group/other mode bits but does not modify the ACL.
 
-See [ACL screenshot](Images/omv-shared-folder-acl-owner-set-to-root.png) for the ACL showing root as the owning user.
+![[omv-shared-folder-acl-owner-set-to-root.png]]
+*Shared folder ACL with `root` as the owning user, which blocks client access regardless of permission bits.*
 
 ### Resolution
 
 Switching the ACL's owning user to the client's user account resolved the issue. The folder became writable and file creation succeeded:
 
-See [resolution screenshot](Images/nfs-share-writable-after-acl-owner-fix.png) for confirmation.
+![[nfs-share-writable-after-acl-owner-fix.png]]
+*NFS share writable and file creation succeeding after the ACL's owning user was changed to the client's user account.*
 
 ### Final Configuration
 

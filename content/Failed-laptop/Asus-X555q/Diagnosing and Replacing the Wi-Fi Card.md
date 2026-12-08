@@ -29,11 +29,13 @@ Since the symptom persisted across OSes with completely different Wi-Fi drivers,
 
 A teardown video was followed for disassembly. The order of removal was: keyboard (unclipped with a plastic pry tool, ribbon cable disconnected last to avoid tearing it), battery, CD drive, then the hard drive assembly (which required disconnecting a ribbon cable and unscrewing a bridge component before it would come free), and finally the motherboard itself — held in by one easy-to-miss screw in addition to the visible ones.
 
-See [labeled internals](Images/asus-x555q-internals-labeled.png) for labeled internals after removing the keyboard, battery, CD drive, and hard drive.
+![[asus-x555q-internals-labeled.png]]
+*Labeled internals after removing the keyboard, battery, CD drive, and hard drive.*
 
 Flipping the motherboard over confirmed the Wi-Fi card's location and let it be identified directly from the part markings on the card:
 
-See [Wi-Fi card closeup](Images/asus-x555q-wifi-card-closeup.png) for the onboard mini-PCIe Wi-Fi card, later confirmed faulty.
+![[asus-x555q-wifi-card-closeup.png]]
+*The onboard mini-PCIe Wi-Fi card, later confirmed faulty.*
 
 ## Replacement Decision
 

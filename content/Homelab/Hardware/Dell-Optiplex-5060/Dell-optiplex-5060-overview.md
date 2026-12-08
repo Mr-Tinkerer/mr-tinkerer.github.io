@@ -18,7 +18,8 @@ A Dell Optiplex 5060 got free from a college IT department clearing out its reti
 
 The PC arrived with a Seagate 500GB hard drive but no RAM sticks — the donor department's policy required removing any DDR4 RAM or SSD/NVMe storage before giving a machine away, due to a RAM shortage at the time. This meant the machine couldn't boot until replacement RAM was sourced.
 
-See [missing RAM screenshot](Images/optiplex-missing-ram-sticks-as-received.png) for the Optiplex as received — no RAM installed, per the donor's take-back policy.
+![[optiplex-missing-ram-sticks-as-received.png]]
+*The Optiplex as received: no RAM installed, per the donor's take-back policy.*
 
 Its CPU is an Intel Core i7-8700, later relevant to the Local AI VM's CPU-only inference performance since that VM runs on this host.
 

@@ -70,7 +70,8 @@ The largest model tested (Llama 3.1 8B) scored highest on the accuracy test set.
 
 Actual RAM usage while a model is loaded and running can exceed the model file's own size once the KV cache and inference overhead are counted. On this 8GB VM, running near 99% RAM usage occurred with only a mid-size model loaded.
 
-See [RAM usage screenshot](Images/local-ai-vm-ram-usage-near-oom-btop.png) for `btop` showing 7.68 GiB of 7.73 GiB RAM in use (99%) on the Local AI VM with `llama-cli` running a single model.
+![[local-ai-vm-ram-usage-near-oom-btop.png]]
+*`btop` showing 7.68 GiB of 7.73 GiB RAM in use (99%) on the Local AI VM with `llama-cli` running a single model.*
 
 ## Measured Throughput per Model (Q4_K_M, `-t 4`)
 

@@ -15,7 +15,8 @@ This page documents hardware-rooted problems hit while turning the ThinkPad P52s
 
 After the Acer's NVMe drive was moved into this ThinkPad, the UEFI boot menu listed the drive, but selecting it just flashed black and returned to the menu.
 
-See [NVMe drive fails GIF](Images/nvme-drive-fails-to-boot-on-thinkpad.gif) for the NVMe drive failing to boot on the ThinkPad — selecting it drops straight back to the boot menu.
+![[nvme-drive-fails-to-boot-on-thinkpad.gif]]
+*The NVMe drive failing to boot on the ThinkPad: selecting it drops straight back to the boot menu.*
 
 ### Cause
 
@@ -29,9 +30,11 @@ Toggling the "Secure Boot" setting to disabled in the UEFI menu was not sufficie
 
 Once OpenWrt was connected to the building's WPA2-EAP Wi-Fi, a second wireless network (WPA2-PSK, its own passphrase) was created so a phone could join the LAN directly, attached to the LAN interface. Turning that access point on caused the phone to connect but report no internet, and shortly after, OpenWrt itself dropped off the building's Wi-Fi entirely.
 
-See [phone connected screenshot](Images/phone-connected-to-custom-ap-with-no-internet.png) for the phone connecting to the new AP but having no internet — the first sign something was wrong.
+![[phone-connected-to-custom-ap-with-no-internet.png]]
+*The phone connecting to the new AP but having no internet: the first sign something was wrong.*
 
-See [OpenWrt disconnected screenshot](Images/openwrt-disconnected-from-building-wifi-after-enabling-ap.png) for OpenWrt losing its connection to the building's Wi-Fi as soon as the AP was turned on.
+![[openwrt-disconnected-from-building-wifi-after-enabling-ap.png]]
+*OpenWrt losing its connection to the building's Wi-Fi as soon as the AP was turned on.*
 
 An hour searching online without finding anything useful was spent, then several more hours working through the problem with Claude, which correctly diagnosed the underlying cause.
 

@@ -24,9 +24,11 @@ Five themes were shortlisted from the Hugo themes showcase: Terminal, Hugo Blog 
 
 Both of these themes failed outright with an RSS build error, rather than just looking wrong, so they were dropped without further testing:
 
-See [Hugo Blog Awesome RSS error](Images/hugo-blog-awesome-theme-rss-build-error.png) for Hugo Blog Awesome failing to build: its `rss.xml` template can't evaluate `Author` on `page.Site`.
+![[hugo-blog-awesome-theme-rss-build-error.png]]
+*Hugo Blog Awesome failing to build: its `rss.xml` template can't evaluate `Author` on `page.Site`.*
 
-See [Diary RSS error](Images/diary-theme-rss-build-error.png) for Diary failing the same way: its `index.rss.xml` template also can't evaluate `Author` on `page.Site`.
+![[diary-theme-rss-build-error.png]]
+*Diary failing the same way: its `index.rss.xml` template also can't evaluate `Author` on `page.Site`.*
 
 ## Terminal, Console, and Archie
 

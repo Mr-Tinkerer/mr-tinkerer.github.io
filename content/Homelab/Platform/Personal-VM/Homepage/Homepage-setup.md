@@ -44,4 +44,5 @@ Homepage is connected to several other home lab services via their own integrati
 
 Custom service icons come from the homarr-labs/dashboard-icons project.
 
-See [dashboard screenshot](Images/homelab-homepage-dashboard-final-layout.png) for the completed Homepage dashboard, grouping services by Hardware, VMs, Productivity, and Personal.
+![[homelab-homepage-dashboard-final-layout.png]]
+*The completed Homepage dashboard, grouping services by Hardware, VMs, Productivity, and Personal.*

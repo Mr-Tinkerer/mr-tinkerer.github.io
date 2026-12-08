@@ -33,4 +33,5 @@ OpenWrt was only reporting ~100MB used out of the laptop's 512GB drive, since th
 
 A live Linux environment was booted and used to resize the `ext4` partition to consume the rest of the disk.
 
-See [ext4 partition resized screenshot](Images/openwrt-ext4-partition-resized-to-full-disk.png) for the `ext4` partition after being resized to use the laptop's full storage capacity.
+![[openwrt-ext4-partition-resized-to-full-disk.png]]
+*The `ext4` partition after being resized to use the laptop's full storage capacity.*

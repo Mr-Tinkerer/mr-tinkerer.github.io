@@ -40,7 +40,8 @@ Obsidian's image embeds (`![[Some Image.png]]`) are Obsidian-specific — they r
 
 The fix was Hugo's page bundles: each post's markdown file and its images lived together in the same folder. Since blog posts don't have nested child posts, each one was treated as a leaf bundle rather than a branch bundle.
 
-See [blog publishing workflow diagram](Images/hugo-blog-publishing-workflow-diagram.png) for the overall plan: write in Obsidian, convert to generic markdown, copy the post + images into Hugo's content folder, build with Hugo, then push/reload. This plan was drawn before any of the tooling existed, so it isn't reproducible after the fact.
+![[hugo-blog-publishing-workflow-diagram.png]]
+*The overall plan: write in Obsidian, convert to generic markdown, copy the post + images into Hugo's content folder, build with Hugo, then push/reload. This plan was drawn before any of the tooling existed, so it isn't reproducible after the fact.*
 
 ---
 

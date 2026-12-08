@@ -44,7 +44,8 @@ The three parts are: the local mount point name under `/mnt` (`OMV`), the NFS mo
 
 Accessing `/mnt/OMV` (e.g., with `ls`) triggers the mount on demand; after the configured timeout with no activity, it unmounts automatically.
 
-See [autofs verification screenshot](Images/autofs-nfs-share-automount-and-idle-unmount-verification.png) for the share mounting on first access and disappearing again after the idle timeout — confirming autofs is managing the mount instead of a static `fstab` entry.
+![[autofs-nfs-share-automount-and-idle-unmount-verification.png]]
+*The share mounting on first access and disappearing again after the idle timeout: confirming autofs is managing the mount instead of a static `fstab` entry.*
 
 ## Gotcha: Other Automounts Under the Same Parent Directory
 

@@ -31,7 +31,8 @@ Two pieces were missing from the official guide:
 
 After saving, connectivity still didn't work until the Tailscale service itself was restarted. After that, the router became reachable over Tailscale from a phone while switching from Wi-Fi to mobile data.
 
-See [successful ping screenshot](Images/tailscale-ping-openwrt-switching-wifi-to-mobile-data.jpg) for successful pings to the router over Tailscale while the phone switches from the building's Wi-Fi to mobile data.
+![[tailscale-ping-openwrt-switching-wifi-to-mobile-data.jpg]]
+*Successful pings to the router over Tailscale while the phone switches from the building's Wi-Fi to mobile data.*
 
 ## Reaching the Rest of the LAN
 

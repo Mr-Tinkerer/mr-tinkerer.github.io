@@ -33,7 +33,8 @@ xdg-open "http://localhost:1313/posts/"
 
 `> /dev/null` silences the server's console output so it doesn't clutter the terminal, and the trailing `&` backgrounds the server so the script can continue instead of blocking on it.
 
-See [xdg-open preview browser launch](Images/blog-script-xdg-open-preview-browser-launch.png) for `xdg-open` launching the default browser straight to the local preview URL from the terminal — confirming the command opens the correct target rather than failing silently or opening the wrong app.
+![[blog-script-xdg-open-preview-browser-launch.png]]
+*`xdg-open` launching the default browser straight to the local preview URL from the terminal: confirming the command opens the correct target rather than failing silently or opening the wrong app.*
 
 The script then loops on a yes/no prompt asking whether to publish; either answer kills the background Hugo server, and answering "no" exits the script without publishing.
 

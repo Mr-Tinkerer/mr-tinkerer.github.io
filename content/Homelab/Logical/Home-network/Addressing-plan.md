@@ -15,7 +15,8 @@ This page documents the home lab's network address, subnet size, and per-device 
 
 With only one router and one switch in the home lab, a traditional multi-tier network topology wasn't needed. The overall services/subnet layout was planned ahead of deployment.
 
-See [network topology diagram](Images/homelab-network-topology-diagram.png) for the home lab's planned network topology and subnet usage.
+![[homelab-network-topology-diagram.png]]
+*The home lab's planned network topology and subnet usage.*
 
 ## Subnet Size
 

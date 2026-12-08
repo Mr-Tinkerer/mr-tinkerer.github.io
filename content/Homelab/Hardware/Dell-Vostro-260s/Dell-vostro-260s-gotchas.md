@@ -15,13 +15,15 @@ This page documents physical/firmware problems discovered after the NAS was move
 
 After OpenMediaVault was installed and the machine (monitor disconnected) was moved to its permanent spot, its web UI became unreachable. Pulling the machine back out and reattaching a monitor showed it was stuck at the POST screen, waiting for a keypress to continue booting.
 
-See [POST wait screenshot](Images/nas-post-screen-waiting-for-keypress.png) for the NAS stuck at POST, waiting for a keyboard press it will never get once deployed headless.
+![[nas-post-screen-waiting-for-keypress.png]]
+*The NAS stuck at POST, waiting for a keyboard press it will never get once deployed headless.*
 
 ### Fix
 
 The "wait for keypress on error/no keyboard" option was disabled in the BIOS, so the machine boots straight through with no keyboard attached.
 
-See [headless boot screenshot](Images/nas-boots-headless-after-disabling-post-wait.png) for the NAS booting straight into OpenMediaVault with no keyboard attached, after the BIOS setting was disabled.
+![[nas-boots-headless-after-disabling-post-wait.png]]
+*The NAS booting straight into OpenMediaVault with no keyboard attached, after the BIOS setting was disabled.*
 
 ## BIOS Settings Resetting After a Long Power-Off
 

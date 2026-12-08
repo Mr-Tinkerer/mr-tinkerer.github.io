@@ -17,7 +17,8 @@ tags:
 
 The extracted `.img` was first copied to an existing Ventoy USB stick. Booting produced an error that Ventoy's own docs explain: OpenWrt images don't ship the kernel modules Ventoy needs, so a separate `ventoy_openwrt.xz` plugin file has to be placed — unextracted — in a `ventoy` folder on the stick.
 
-See [Ventoy boot error screenshot](Images/ventoy-openwrt-boot-error-missing-kernel-modules.png) for the Ventoy boot error caused by the missing kernel-module plugin.
+![[ventoy-openwrt-boot-error-missing-kernel-modules.png]]
+*The Ventoy boot error caused by the missing kernel-module plugin.*
 
 Even after placing the plugin file (first extracted by mistake, then correctly left as the `.xz`), OpenWrt booted partway, printed kernel messages, then rebooted itself — the log showed `/dev/ventoy2: Can't lookup blockdev`. Ventoy was abandoned as the boot medium for this image.
 

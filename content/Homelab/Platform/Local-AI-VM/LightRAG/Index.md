@@ -20,7 +20,7 @@ This page documents the LightRAG and Docling self-hosted RAG stack deployed on t
 
 ## Documentation
 
-See [[LightRAG and Docling Self-Hosted RAG Stack|LightRAG and Docling RAG Stack]] for comprehensive documentation covering:
+See [[LightRAG-and-Docling-Self-Hosted-RAG-Stack|LightRAG and Docling RAG Stack]] for comprehensive documentation covering:
 
 - Era timeline and deployment history
 - Hardware and repository layout

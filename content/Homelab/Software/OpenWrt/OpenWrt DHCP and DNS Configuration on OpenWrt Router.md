@@ -21,7 +21,8 @@ When the LAN interface's address is edited under `Network → Interfaces` and sa
 
 OpenWrt has a safety feature that auto-reverts a LAN address change if the new address isn't reached within roughly 90 seconds, to avoid permanently locking the admin out.
 
-See [LAN IP change screenshot](Images/openwrt-lan-ip-change-pings-dropping-auto-revert.png) for pings dropping partway through — OpenWrt auto-reverting the LAN address change because the new address wasn't reached in time.
+![[openwrt-lan-ip-change-pings-dropping-auto-revert.png]]
+*Pings dropping partway through: OpenWrt auto-reverting the LAN address change because the new address wasn't reached in time.*
 
 ### Consequence
 
@@ -31,7 +32,8 @@ The client machine must be reconfigured to use the new subnet before the 90-seco
 
 A router can temporarily hold more than one IP/subnet on the same interface at once (e.g., keeping the old `192.168.1.1/24` alongside a new `10.10.0.14/28`). This is useful for reaching other devices still on the old subnet while migrating them one at a time. OpenWrt automatically adds a route for each address it holds.
 
-See [multi-IP routing screenshot](Images/multiple-ip-addresses-routing-both-subnets.png) for successfully reaching a device still on the old `192.168.1.0/24` subnet from a client already migrated to the new `10.10.0.0/28` subnet, thanks to the router holding both addresses.
+![[multiple-ip-addresses-routing-both-subnets.png]]
+*Successfully reaching a device still on the old `192.168.1.0/24` subnet from a client already migrated to the new `10.10.0.0/28` subnet, thanks to the router holding both addresses.*
 
 ## DHCP Server Range
 
@@ -47,13 +49,15 @@ This was misread as an end address once, causing DHCP leases to be handed out ou
 
 The NAS picked up a DHCP lease that was technically within the correct network but outside the range intended to be handed out.
 
-See [DHCP lease outside range screenshot](Images/omv-dhcp-lease-outside-intended-range.png) for the NAS's DHCP-assigned address unexpectedly outside the intended pool.
+![[omv-dhcp-lease-outside-intended-range.png]]
+*The NAS's DHCP-assigned address unexpectedly outside the intended pool.*
 
 ### Resolution
 
 Correcting `Limit` to the right count fixed the pool boundary.
 
-See [corrected DHCP range screenshot](Images/corrected-dhcp-limit-vs-end-fields.png) for the corrected DHCP range after fixing the `Limit`/`End` misunderstanding.
+![[corrected-dhcp-limit-vs-end-fields.png]]
+*The corrected DHCP range after fixing the `Limit`/`End` misunderstanding.*
 
 ## Custom DNS Hostnames and TLD
 

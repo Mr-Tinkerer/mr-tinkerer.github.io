@@ -24,7 +24,8 @@ This only needs to run once — it persists across reboots. The advertised route
 
 After approval, other mesh devices can reach any LAN IP directly, including OpenMediaVault.
 
-See [subnet route screenshot](Images/tailscale-omv-access-via-subnet-route-mobile-data.jpg) for reaching OMV's web UI from a phone on mobile data, via the router's advertised LAN subnet route.
+![[tailscale-omv-access-via-subnet-route-mobile-data.jpg]]
+*Reaching OMV's web UI from a phone on mobile data, via the router's advertised LAN subnet route.*
 
 See [[Homelab/Logical/Home-network/Addressing-plan|the addressing plan]] for the `10.10.0.0/28` subnet itself.
 

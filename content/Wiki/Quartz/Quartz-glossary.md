@@ -9,9 +9,9 @@ tags:
 
 ## Quartz
 
-A [[Old-blog-site/Hugo/Hugo-glossary#Static site generator|static site generator]] built specifically to publish [[#Obsidian vault|Obsidian vaults]] as browsable websites, preserving wikilinks, backlinks, and graph views. It's what turns this vault into the site you're reading. See [Quartz's own docs](https://quartz.jzhao.xyz/) for the full reference.
+A [[Old-blog-site/Hugo/Hugo-glossary#Static Site Generator|static site generator]] built specifically to publish [[#Obsidian vault|Obsidian vaults]] as browsable websites, preserving wikilinks, backlinks, and graph views. It's what turns this vault into the site you're reading. See [Quartz's own docs](https://quartz.jzhao.xyz/) for the full reference.
 
-![[Old-blog-site/Hugo/Hugo-glossary#Static site generator]]
+![[Old-blog-site/Hugo/Hugo-glossary#Static Site Generator]]
 
 ## Obsidian vault
 

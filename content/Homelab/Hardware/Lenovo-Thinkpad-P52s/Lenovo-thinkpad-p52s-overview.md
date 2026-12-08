@@ -20,7 +20,8 @@ Since the Acer Aspire 3 already had a working OpenWrt install but turned out to 
 
 The ThinkPad's NVMe slot isn't obvious from a top-down view of the motherboard — it sits underneath a large metal shield in the bottom-left of the case (likely reused from an older model that put a 2.5" SSD in that spot, with a newer NVMe adapter substituted in during a later revision).
 
-See [NVMe slot location screenshot](Images/thinkpad-p52s-nvme-slot-hidden-under-metal-shield.png) for the NVMe slot's actual location, hidden under a metal shield — not visible without knowing to look under it.
+![[thinkpad-p52s-nvme-slot-hidden-under-metal-shield.png]]
+*The NVMe slot's actual location, hidden under a metal shield: not visible without knowing to look under it.*
 
 The internal (second) battery was removed while the case was open, so the router now runs wall-power only.
 

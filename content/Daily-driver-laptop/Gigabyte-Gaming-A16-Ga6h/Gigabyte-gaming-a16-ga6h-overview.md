@@ -36,7 +36,8 @@ The laptop's BIOS does not expose a dedicated "IOMMU" toggle. Instead:
 - **Intel Virtualization Technology (VMX)** — Available in the Peripherals page
 - **IOMMU verification** — Confirmed from within Linux via `sudo dmesg | grep -i IOMMU` (looking for "DMAR: IOMMU enabled")
 
-See [BIOS screenshot](Images/bios-virtualization-technology-option.png) for the Peripherals page layout.
+![[bios-virtualization-technology-option.png]]
+*BIOS Peripherals page with the Intel Virtualization Technology (VMX) option, the only virtualization toggle the firmware exposes.*
 
 ## Power Management
 

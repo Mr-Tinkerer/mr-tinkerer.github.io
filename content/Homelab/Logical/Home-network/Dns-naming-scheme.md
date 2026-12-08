@@ -20,7 +20,8 @@ Rather than a generic TLD like `.com` or `.net`, a custom, unregistered TLD is u
 
 Setting the router's `Local domain` field alone doesn't retroactively migrate hostnames already recorded under a different suffix. The target domain (including the TLD) must be set explicitly on each hostname record to move it over.
 
-See [custom TLD screenshot](Images/omv-accessible-via-custom-tld-uhhhhh.png) for the NAS reachable at `omv.uhhhhh` after explicitly setting the domain on its DNS record.
+![[omv-accessible-via-custom-tld-uhhhhh.png]]
+*The NAS reachable at `omv.uhhhhh` after explicitly setting the domain on its DNS record.*
 
 ### HTTPS Certificates
 

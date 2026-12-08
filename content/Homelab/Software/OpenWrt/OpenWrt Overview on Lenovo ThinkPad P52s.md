@@ -10,9 +10,11 @@ tags:
 
 OpenWrt is the router OS running on the Lenovo ThinkPad P52s. Besides routing, it hosts the home lab's DNS, reverse proxy, and mesh-VPN services.
 
-See [router services diagram](Images/openwrt-router-services-diagram.png) for the services planned to run on the OpenWrt router: DNS, Nginx, and Tailscale.
+![[openwrt-router-services-diagram.png]]
+*The services planned to run on the OpenWrt router: DNS, Nginx, and Tailscale.*
 
-See [full home lab services layout](Images/homelab-services-layout-diagram.png) for the broader plan for every service across the whole home lab at the time of hardware assembly, grouping services onto VMs so related services can be managed and networked together.
+![[homelab-services-layout-diagram.png]]
+*The broader plan for every service across the whole home lab at the time of hardware assembly, grouping services onto VMs so related services can be managed and networked together.*
 
 ## Pages in This Bucket
 

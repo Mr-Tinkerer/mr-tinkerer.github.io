@@ -19,7 +19,8 @@ With the NAS share mounted (see [[Auto-Mounting the NAS Share with autofs|Auto-M
 
 A Borg repository was created once, at the mount point, with `borg init --encryption=repokey borg`. A backup was taken with `borg create`, excluding caches, game libraries, and the trash directory, combined with `notify-send` so a desktop notification appears on completion of what can be a multi-hour run.
 
-See [initial backup stats screenshot](Images/borg-backup-initial-run-stats.png) for stats from the first backup run: ~543,000 files, 178.87 GB deduplicated down to 110.39 GB, taking just under 3 hours — evidence of the backup actually completing successfully with real numbers.
+![[borg-backup-initial-run-stats.png]]
+*Stats from the first backup run: ~543,000 files, 178.87 GB deduplicated down to 110.39 GB, taking just under 3 hours: evidence of the backup actually completing successfully with real numbers.*
 
 ## Automating the Backup
 
@@ -27,7 +28,8 @@ Running the `borg create` command by hand isn't sustainable. A bash script wraps
 
 The script is maintained in the [Project-Dump repo](https://github.com/Mr-Tinkerer/Project-Dump/tree/main/Daily%20Driver%20Laptop/Auto%20Backup) rather than reproduced here. Using it requires setting the repo path, placing the Borg passphrase in the secret file it expects, and adjusting the include/exclude paths for own backup targets.
 
-See [notification screenshot](Images/borg-backup-automation-notify-send-notifications.png) for desktop notifications firing for the start and completion of an automated run — confirming the script's notification path actually works end-to-end, not just the backup itself.
+![[borg-backup-automation-notify-send-notifications.png]]
+*Desktop notifications firing for the start and completion of an automated run: confirming the script's notification path actually works end-to-end, not just the backup itself.*
 
 ## Scheduling with systemd Timers
 

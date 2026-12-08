@@ -17,7 +17,8 @@ Nextcloud Office is powered by a separate Collabora Online server, run as its ow
 - **Access:** `office.nextcloud.uhhhhh`
 - **Container:** `collabora` on the shared Podman network
 
-See [reachable verification screenshot](Images/nextcloud-collabora-server-reachable-verification.png) for Nextcloud confirming Collabora Online is reachable, along with the URLs each side uses to reach the other.
+![[nextcloud-collabora-server-reachable-verification.png]]
+*Nextcloud confirming Collabora Online is reachable, along with the URLs each side uses to reach the other.*
 
 ## Verification
 

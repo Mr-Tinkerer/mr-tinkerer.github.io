@@ -19,9 +19,11 @@ After initial setup, the `Network → Wireless` tab didn't appear in LuCI at all
 
 The laptop's Wi-Fi card works under Linux by booting a live Ubuntu 22.04 environment and successfully using it on kernel `6.8.0`, older than OpenWrt's own `6.12.94`.
 
-See [Ubuntu live environment screenshot](Images/ubuntu-2204-live-environment-wifi-working-older-kernel.png) for the Ubuntu 22.04 live environment using the Wi-Fi chip fine on an older kernel than OpenWrt ships — confirming the chip works under Linux.
+![[ubuntu-2204-live-environment-wifi-working-older-kernel.png]]
+*The Ubuntu 22.04 live environment using the Wi-Fi chip fine on an older kernel than OpenWrt ships: confirming the chip works under Linux.*
 
-See [missing device screenshot](Images/openwrt-wifi-card-missing-from-interface-dropdown.png) for the Wi-Fi device missing from OpenWrt's own interface device list before driver packages were installed.
+![[openwrt-wifi-card-missing-from-interface-dropdown.png]]
+*The Wi-Fi device missing from OpenWrt's own interface device list before driver packages were installed.*
 
 ### Root Cause
 
@@ -31,7 +33,8 @@ This is specific to OpenWrt's minimal default image, not a hardware fault — th
 
 Since OpenWrt lacks `lshw`, a live Fedora boot was used to run `lshw -c network`, which identified the chip as an Intel Dual Band Wireless-AC 8265/8275.
 
-See [lshw output screenshot](Images/lshw-output-identifying-intel-8265-wifi-chip.png) for the `lshw -c network` output identifying the exact Wi-Fi chip model — the only reliable way to know which firmware/driver packages to grab.
+![[lshw-output-identifying-intel-8265-wifi-chip.png]]
+*The `lshw -c network` output identifying the exact Wi-Fi chip model: the only reliable way to know which firmware/driver packages to grab.*
 
 ## Offline Package Installation
 
@@ -78,7 +81,8 @@ Dependencies were resolved by hand, one missing-dependency error at a time, unti
 
 After installing all packages and rebooting, the Wireless tab appeared in LuCI.
 
-See [wireless tab screenshot](Images/openwrt-wireless-tab-appears-after-driver-install.png) for the Wireless tab now available after installing the Intel 8265 firmware and supporting kernel modules.
+![[openwrt-wireless-tab-appears-after-driver-install.png]]
+*The Wireless tab now available after installing the Intel 8265 firmware and supporting kernel modules.*
 
 ### wpa_supplicant Requirement
 

@@ -16,7 +16,8 @@ This page covers connecting to a WPA2 Enterprise network with wpa_supplicant on 
 
 GNOME's network UI has no fields for WPA2 Enterprise (username/password/PEAP), so a GNOME-based live USB (e.g., Ubuntu desktop) couldn't join the enterprise network at all. KDE does expose these fields.
 
-See [KDE Wi-Fi fields screenshot](Images/kde-wpa2-enterprise-connect-fields.png) for KDE's Wi-Fi connection dialog exposing the WPA2 Enterprise fields (security type, PEAP, inner authentication, identity/password) that GNOME's equivalent dialog lacks.
+![[kde-wpa2-enterprise-connect-fields.png]]
+*KDE's Wi-Fi connection dialog exposing the WPA2 Enterprise fields (security type, PEAP, inner authentication, identity/password) that GNOME's equivalent dialog lacks.*
 
 This was only needed to get initial connectivity for OS installation/testing. The actual server doesn't run a desktop environment.
 

@@ -70,7 +70,8 @@ openssl x509 -req -in openwrt.csr -CA openCA.pem -CAkey openCA.key -CAcreateseri
 
 Once Nginx is pointed at the resulting `.crt`/`.key` pair and restarted, HTTPS works with no browser trust warning, provided the root CA has already been installed on the client.
 
-See [trusted HTTPS screenshot](Images/nginx-https-trusted-no-warning-private-ca.png) for HTTPS working with no certificate warning, after the private CA's root certificate was installed on the client and a per-domain cert was signed with it.
+![[nginx-https-trusted-no-warning-private-ca.png]]
+*HTTPS working with no certificate warning, after the private CA's root certificate was installed on the client and a per-domain cert was signed with it.*
 
 ## Repeating This Per Domain
 

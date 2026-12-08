@@ -39,7 +39,8 @@ The same hook extended to also rewrite the login splash screen (`/etc/issue`) wi
 sed -i "s|https://$new_ip_address|" /etc/issue
 ```
 
-See [splash screen screenshot](Images/proxmox-splash-screen-dynamic-ip.png) for the login splash screen showing the current Web UI address, kept accurate across DHCP lease changes.
+![[proxmox-splash-screen-dynamic-ip.png]]
+*The login splash screen showing the current Web UI address, kept accurate across DHCP lease changes.*
 
 ## NAT, Bridging, and Routing for VM Traffic
 

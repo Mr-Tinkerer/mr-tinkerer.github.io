@@ -20,15 +20,18 @@ The ECC kit was later traded, seller-to-seller, for an equivalent non-ECC 2x8GB 
 
 The 2.5" SSD salvaged from the Acer laptop (from a previous, failed laptop-as-Proxmox-host attempt) was too small physically to sit in the Optiplex's 3.5" drive cage:
 
-See [SSD too small screenshot](Images/acer-ssd-too-small-for-optiplex-drive-cage.jpg) for the salvaged SSD not fitting the Optiplex's stock drive cage — no bracket for a 2.5" drive.
+![[acer-ssd-too-small-for-optiplex-drive-cage.jpg]]
+*The salvaged SSD not fitting the Optiplex's stock drive cage: no bracket for a 2.5" drive.*
 
 It was mounted with duct tape across all four corners instead of a proper bracket, after removing the drive cage to make the work easier:
 
-See [duct tape mount screenshot](Images/optiplex-ssd-mounted-with-duct-tape.png) for the SSD held down with duct tape in place of a missing 2.5"-to-3.5" mounting bracket.
+![[optiplex-ssd-mounted-with-duct-tape.png]]
+*The SSD held down with duct tape in place of a missing 2.5"-to-3.5" mounting bracket.*
 
 Separately, the Optiplex only outputs DisplayPort or VGA, while the monitor on hand was HDMI-only. A borrowed DisplayPort→DVI-D adapter chained with a DVI-D→HDMI adapter got a temporary picture for the OS install:
 
-See [adapter chain screenshot](Images/optiplex-booting-after-dp-to-hdmi-adapter-fix.jpg) for the Optiplex booting with output via the DisplayPort→DVI-D→HDMI adapter chain.
+![[optiplex-booting-after-dp-to-hdmi-adapter-fix.jpg]]
+*The Optiplex booting with output via the DisplayPort→DVI-D→HDMI adapter chain.*
 
 ## Result
 
