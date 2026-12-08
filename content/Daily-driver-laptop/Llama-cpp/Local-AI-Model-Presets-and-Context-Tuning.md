@@ -46,7 +46,7 @@ llama-server --host 127.0.0.1 --port 9931 --no-ui --models-max 2 \
   --sleep-idle-seconds 180 --models-preset %h/Projects/LLMs/presets.ini
 ```
 
-**Localhost only, no API key:** The LAN listener (`10.10.0.11`) and `--api-key` were removed. The LAN listener existed so the laptop could temporarily take inference work off the Local-AI VM for LightRAG; with LightRAG archived, no remote client remains. See [[Homelab/Platform/Local-AI-VM/Llama.cpp/LLM Services Configuration and API Setup on Local-AI VM (Fedora)#Localhost-Only Binding|localhost-only binding]].
+**Localhost only, no API key:** The LAN listener (`10.10.0.11`) and `--api-key` were removed. The LAN listener existed so the laptop could temporarily take inference work off the Local-AI VM for LightRAG; with LightRAG archived, no remote client remains. See [[Homelab/Platform/Local-AI-VM/Llama-cpp/LLM Services Configuration and API Setup on Local-AI VM (Fedora)#Localhost-Only Binding|localhost-only binding]].
 
 ---
 

@@ -39,5 +39,5 @@ For Podman Compose deployment information (historical reference), see [[Homelab/
 
 ## Related Documentation
 
-- [[Homelab/Platform/Local-AI-VM/Llama.cpp|Llama.cpp on Local-AI-VM Overview]] - Main Llama.cpp documentation
+- [[Homelab/Platform/Local-AI-VM/Llama-cpp|Llama.cpp on Local-AI-VM Overview]] - Main Llama.cpp documentation
 - [[Homelab/Platform/Local-AI-VM/LightRAG/LightRAG-Glossary|LightRAG Glossary]] - LightRAG-specific terms

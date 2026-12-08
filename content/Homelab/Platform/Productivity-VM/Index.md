@@ -37,7 +37,7 @@ PDF manipulation tool providing document conversion, merging, splitting, and edi
 
 E-book conversion service for transforming various ebook formats.
 
-- [[Homelab/Platform/Productivity-VM/Convertx/ConvertX Installation on Productivity VM (Debian)|ConvertX Installation]]
+- [[Homelab/Platform/Productivity-VM/Convertx/Convertx-installation|ConvertX Installation]]
 
 ## Service Dependencies
 

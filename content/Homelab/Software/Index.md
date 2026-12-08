@@ -16,7 +16,7 @@ This domain documents all software systems in the home lab, organized by type an
 
 Primary hypervisor managing all VMs and containers in the home lab.
 
-* [[Homelab/Software/Proxmox/Installing Proxmox on a Wi-Fi-Only Machine|Proxmox Installation]]
+* [[Homelab/Software/Proxmox/Proxmox-installation|Proxmox Installation]]
 
 # Networking
 
@@ -46,7 +46,7 @@ Mesh network and subnet routing for secure remote access.
 Network-attached storage providing file sharing, backups, and media services.
 
 * [[Homelab/Software/OpenMediaVault/OpenMediaVault-Glossary|OpenMediaVault Glossary]]
-* [[Homelab/Software/OpenMediaVault/Openmediavault-installation on Dell Vostro 260s|OpenMediaVault Installation]]
+* [[Homelab/Software/OpenMediaVault/Openmediavault-installation|OpenMediaVault Installation]]
 * [[Homelab/Software/OpenMediaVault/OMV filesystem migration from BTRFS to EXT4|Filesystem Migration]]
 
 # Containerization
@@ -93,7 +93,7 @@ E-book conversion service.
 
 Local LLM inference engine.
 
-* [[Homelab/Platform/Local-AI-VM/Llama.cpp|Llama.cpp]]
+* [[Homelab/Platform/Local-AI-VM/Llama-cpp|Llama.cpp]]
 
 ## Open-WebUI
 

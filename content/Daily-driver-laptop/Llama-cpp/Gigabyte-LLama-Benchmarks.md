@@ -7,9 +7,9 @@ tags:
   - benchmark
 ---
 
-This machine (Gigabyte GAMING A16, RTX 5060 Laptop GPU, CachyOS) is separate hardware from the CPU-only Local-AI-VM tracked in [[Homelab/Platform/Local-AI-VM/Llama.cpp/Benchmarks|the Local-AI-VM benchmarks]] — don't mix numbers between the two, though the model sweep below uses the same model set for comparison.
+This machine (Gigabyte GAMING A16, RTX 5060 Laptop GPU, CachyOS) is separate hardware from the CPU-only Local-AI-VM tracked in [[Homelab/Platform/Local-AI-VM/Llama-cpp/Benchmarks|the Local-AI-VM benchmarks]] — don't mix numbers between the two, though the model sweep below uses the same model set for comparison.
 
-See [[Daily-driver-laptop/Llama.cpp/Llama.cpp Installation on Gigabyte Gaming A16#GPU-specific flags|Llama.cpp Installation on Gigabyte Gaming A16]] for what each flag below means, and see [[Homelab/Platform/Local-AI-VM/Llama.cpp/Llama-cpp-glossary|the canonical glossary]] for `pp512`/`tg128` and other general terms.
+See [[Daily-driver-laptop/Llama-cpp/Installation#GPU-Specific Flags|Llama.cpp Installation on Gigabyte Gaming A16]] for what each flag below means, and see [[Homelab/Platform/Local-AI-VM/Llama-cpp/Llama-cpp-glossary|the canonical glossary]] for `pp512`/`tg128` and other general terms.
 
 ---
 
@@ -30,7 +30,7 @@ Max-safe-`-c` figures here are VRAM-driven ceilings (8GB card), not directly com
 **Open items:**
 - Power profile in effect during this sweep wasn't recorded — given the [[Power-profiles-and-gpu-performance|power-profile finding]], confirm/record it and ideally re-run under the laptop's chosen standard profile.
 - `-fa`/flash-attention state during this run wasn't recorded.
-- Compare against the [[Homelab/Platform/Local-AI-VM/Llama.cpp/Benchmarks|Local-AI-VM CPU baselines]] once profile/flash-attention state is confirmed, to quantify GPU speedup per model.
+- Compare against the [[Homelab/Platform/Local-AI-VM/Llama-cpp/Benchmarks|Local-AI-VM CPU baselines]] once profile/flash-attention state is confirmed, to quantify GPU speedup per model.
 
 ---
 
@@ -130,7 +130,7 @@ Here `performance` wins, as its name suggests — ~54% faster pp512, ~2.6x faste
 | 60,416 | 11.3 | 28.2 |
 | 72,704 | 10.5 | 27.6 |
 
-Without [[Llama-cpp-glossary#`-nkvo` / `--no-kv-offload`\|`-nkvo`]], throughput degrades continuously as context grows (37.5 → 10.5 t/s, a ~3.6x collapse) — the growing KV cache gradually crowds out VRAM headroom, rather than triggering a one-time fallback. With `-nkvo`, throughput stays flat (~27–33 t/s) regardless of context, since the cache never competes with weights for VRAM and only pays a roughly constant PCIe-transfer cost per token.
+Without [[Daily-driver-laptop/Llama-cpp/Llama-cpp-glossary#`-nkvo` / `--no-kv-offload`\|`-nkvo`]], throughput degrades continuously as context grows (37.5 → 10.5 t/s, a ~3.6x collapse) — the growing KV cache gradually crowds out VRAM headroom, rather than triggering a one-time fallback. With `-nkvo`, throughput stays flat (~27–33 t/s) regardless of context, since the cache never competes with weights for VRAM and only pays a roughly constant PCIe-transfer cost per token.
 
 There's a real crossover, so `-nkvo` isn't a universal win: at ~11K tokens, leaving it off is faster (37.5 vs 33.2 t/s); somewhere between ~11K and ~24K tokens the lines cross, and past that `-nkvo` wins by a growing margin (up to ~2.6x faster at 72,704 tokens).
 
@@ -151,7 +151,7 @@ There's a real crossover, so `-nkvo` isn't a universal win: at ~11K tokens, leav
 llama-cli -m Qwen3-14B-Q4_K_M.gguf -p "Write me a 1000 word story about how AI is going to kill all humans" -st -c 11265 -nkvo
 ```
 
-Result: `Prompt: 56.9 t/s | Generation: 9.9 t/s`. `btop` showed most of the model resident in VRAM with the remainder in system RAM — confirming that on a GPU-enabled build, leaving [[Llama-cpp-glossary#`-ngl` / `--n-gpu-layers`\|`-ngl`]] unset auto-fits as many layers as VRAM allows rather than defaulting to CPU-only.
+Result: `Prompt: 56.9 t/s | Generation: 9.9 t/s`. `btop` showed most of the model resident in VRAM with the remainder in system RAM — confirming that on a GPU-enabled build, leaving [[Daily-driver-laptop/Llama-cpp/Llama-cpp-glossary#`-ngl` / `--n-gpu-layers`\|`-ngl`]] unset auto-fits as many layers as VRAM allows rather than defaulting to CPU-only.
 
 | Model / mode | tg128-equivalent (t/s) |
 |---|---|

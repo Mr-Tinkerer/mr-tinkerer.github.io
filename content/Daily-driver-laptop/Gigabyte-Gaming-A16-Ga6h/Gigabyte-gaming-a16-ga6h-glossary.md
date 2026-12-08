@@ -29,7 +29,7 @@ The desktop shell used on this laptop (running on top of [[Gigabyte-gaming-a16-g
 
 ## Niri
 
-A scrollable-tiling Wayland compositor/window manager — this laptop's window manager, replacing a traditional desktop environment like GNOME or KDE Plasma. Being minimal by design means it doesn't apply theming or manage per-app environment variables the way a full DE would, which is the root cause behind [[Niri-dark-theme-fix|the dark-theme inconsistencies]] that need manual fixing, and it's also why the [[../Windows-Gaming-VM/GPU-Passthrough/Pt 6, Dynamic-driver-switching|GPU passthrough driver-switching script]] has to explicitly tell Niri to stop rendering through the dedicated GPU rather than that happening automatically. See the [Niri GitHub repository](https://github.com/niri-wm/niri).
+A scrollable-tiling Wayland compositor/window manager — this laptop's window manager, replacing a traditional desktop environment like GNOME or KDE Plasma. Being minimal by design means it doesn't apply theming or manage per-app environment variables the way a full DE would, which is the root cause behind [[Niri-dark-theme-fix|the dark-theme inconsistencies]] that need manual fixing, and it's also why the [[Daily-driver-laptop/Windows-Gaming-VM/GPU-Passthrough/Pt 6, Dynamic-driver-switching|GPU passthrough driver-switching script]] has to explicitly tell Niri to stop rendering through the dedicated GPU rather than that happening automatically. See the [Niri GitHub repository](https://github.com/niri-wm/niri).
 
 ## GTK
 

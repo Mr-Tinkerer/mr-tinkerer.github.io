@@ -18,7 +18,7 @@ None — this is the first step.
 
 Build a Windows 10 VM under [[Generic-Info/Libvirt/Libvirt-glossary#QEMU|QEMU]]/[[Generic-Info/Libvirt/Libvirt-glossary#KVM|KVM]] (managed with [[Generic-Info/Libvirt/Libvirt-glossary#libvirt|libvirt]] and [[Generic-Info/Libvirt/Libvirt-glossary#Virt Manager|Virt Manager]]) that can later be given the laptop's dedicated GPU. Reasons for this setup: confirming whether a game issue comes from [Proton](https://github.com/ValveSoftware/Proton) rather than the game itself, and running untrusted software isolated from the host while still getting full GPU performance.
 
-Type 2 hypervisors (VirtualBox, VMware Workstation) are avoided because they compete with the host OS for hardware access, making full GPU passthrough impractical — see [[Generic-Info/Libvirt/Libvirt-glossary#Hypervisor (Type 1 vs Type 2)|Hypervisor]]. QEMU with KVM behaves like a Type 1 hypervisor since KVM lets it access hardware directly through the kernel.
+Type 2 hypervisors (VirtualBox, VMware Workstation) are avoided because they compete with the host OS for hardware access, making full GPU passthrough impractical — see [[Daily-driver-laptop/Windows-Gaming-VM/Windows-gaming-vm-glossary#Hypervisor (Type 1 vs Type 2)|Hypervisor]]. QEMU with KVM behaves like a Type 1 hypervisor since KVM lets it access hardware directly through the kernel.
 
 ## Prerequisites for GPU passthrough in general
 

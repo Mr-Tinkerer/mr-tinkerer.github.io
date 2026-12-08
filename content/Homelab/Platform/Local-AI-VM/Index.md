@@ -31,7 +31,7 @@ The VM runs Fedora as its guest operating system, configured with CPU pinning an
 
 Local LLM inference engine serving various large language models with CPU-optimized compilation for maximum performance without GPU acceleration.
 
-- [[Homelab/Platform/Local-AI-VM/Llama.cpp|Llama.cpp]]
+- [[Homelab/Platform/Local-AI-VM/Llama-cpp|Llama.cpp]]
 
 ### Open-WebUI
 
@@ -65,13 +65,13 @@ Self-hosted LightRAG and Docling RAG stack. Archived because the quiz bot reads 
 
 All services run as Podman containers on Fedora, following the Podman over Docker architecture. Services communicate via a shared Podman network.
 
-Llama.cpp serves as the primary inference engine, with Open-WebUI providing the user interface and SearXNG offering search capabilities. `llama-server` listens on `127.0.0.1:9931` only; Open-WebUI (host networking) and the quiz bot reach it over loopback. See [[Homelab/Platform/Local-AI-VM/Llama.cpp/LLM Services Configuration and API Setup on Local-AI VM (Fedora)#Localhost-Only Binding|localhost-only binding]]. The inference workload determines resource allocation priorities.
+Llama.cpp serves as the primary inference engine, with Open-WebUI providing the user interface and SearXNG offering search capabilities. `llama-server` listens on `127.0.0.1:9931` only; Open-WebUI (host networking) and the quiz bot reach it over loopback. See [[Homelab/Platform/Local-AI-VM/Llama-cpp/LLM Services Configuration and API Setup on Local-AI VM (Fedora)#Localhost-Only Binding|localhost-only binding]]. The inference workload determines resource allocation priorities.
 
 ---
 
 ## Performance Considerations
 
-The VM is configured for CPU-only inference, with llama.cpp compiled with native CPU instruction set optimization (AVX2, FMA). See [[Homelab/Platform/Local-AI-VM/Llama.cpp/Build-and-cpu-tuning|Llama.cpp Build and CPU tuning]] for build details and performance verification.
+The VM is configured for CPU-only inference, with llama.cpp compiled with native CPU instruction set optimization (AVX2, FMA). See [[Homelab/Platform/Local-AI-VM/Llama-cpp/Build-and-cpu-tuning|Llama.cpp Build and CPU tuning]] for build details and performance verification.
 
 Resource allocation is tuned for inference workloads, prioritizing CPU threads over GPU capabilities. The [[Homelab/Logical/Virtual-machines/Vm-allocation|VM allocation roster]] documents resource distribution across all VMs.
 

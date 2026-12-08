@@ -28,4 +28,4 @@ Since the root account had no password set yet (this was a fresh install after t
 
 ---
 
-This completes the base install. See [[Homelab/Software/OpenWrt/Wifi-driver-installation|Wi-Fi driver installation]] next.
+This completes the base install. See [[Homelab/Software/OpenWrt/OpenWrt Wi-Fi Driver Installation on Lenovo ThinkPad P52s|Wi-Fi driver installation]] next.

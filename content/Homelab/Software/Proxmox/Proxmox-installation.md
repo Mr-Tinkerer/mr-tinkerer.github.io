@@ -28,4 +28,4 @@ The filesystem choice required evaluation of available options:
 
 After installation completes, access the Proxmox web UI to confirm successful installation.
 
-See [[Homelab/Software/Proxmox/Quick-fixes|Quick fixes]] for post-install cleanup (enterprise repos, password, DNS).
+See [[Homelab/Software/Proxmox/Proxmox Quick Fixes on Proxmox Hypervisor|Quick fixes]] for post-install cleanup (enterprise repos, password, DNS).

@@ -33,5 +33,5 @@ The custom Bash script written to convert Obsidian markdown posts into Hugo-read
 
 How the built site was hosted on GitHub Pages: the account/repo setup, the worktree-based approach tried and abandoned, and the switch to a GitHub Actions-based deployment that actually worked.
 
-- [[GitHub-Pages/Github-pages-glossary|Glossary]]
+- [[Old-blog-site/GitHub-Pages/Github-pages-glossary|Glossary]]
 - [[GitHub-Pages/Deployment|Deployment]]

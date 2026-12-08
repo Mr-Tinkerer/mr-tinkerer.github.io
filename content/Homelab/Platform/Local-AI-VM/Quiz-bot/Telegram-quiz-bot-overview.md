@@ -94,7 +94,7 @@ Any other text while a question is open is treated as the answer.
 
 **Data exposure:** The script only reads the notes. Questions, answers, and replies do pass through Telegram's servers.
 
-**Model endpoint:** The script calls `llama-server` on `127.0.0.1:9931`, which listens on loopback only. See [[Homelab/Platform/Local-AI-VM/Llama.cpp/LLM Services Configuration and API Setup on Local-AI VM (Fedora)#Localhost-Only Binding|localhost-only binding]].
+**Model endpoint:** The script calls `llama-server` on `127.0.0.1:9931`, which listens on loopback only. See [[Homelab/Platform/Local-AI-VM/Llama-cpp/LLM Services Configuration and API Setup on Local-AI VM (Fedora)#Localhost-Only Binding|localhost-only binding]].
 
 ---
 
@@ -114,4 +114,4 @@ Any other text while a question is open is treated as the answer.
 
 - [[Telegram-quiz-bot-installation|Telegram quiz bot installation]]
 - [[Telegram-quiz-bot-glossary|Telegram quiz bot glossary]]
-- [[Homelab/Platform/Local-AI-VM/Llama.cpp/Serving-as-a-service|Llama.cpp serving as a service]]
+- [[Homelab/Platform/Local-AI-VM/Llama-cpp/Serving-as-a-service|Llama.cpp serving as a service]]

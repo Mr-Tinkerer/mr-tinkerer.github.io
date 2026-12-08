@@ -22,7 +22,7 @@ The Arrrrgh Windows Server VM provides a dedicated Windows-based platform for me
 
 ## Guest OS
 
-The VM runs Windows Server as its guest operating system. See [[Homelab/Platform/Arrrrgh-VM/Windows Server 2019 Installation and Configuration on Arrrrgh VM|Windows Server]] for OS-level details and virtualization configuration.
+The VM runs Windows Server as its guest operating system. See [[Homelab/Platform/Arrrrgh-VM/Windows Server|Windows Server]] for OS-level details and virtualization configuration.
 
 ---
 

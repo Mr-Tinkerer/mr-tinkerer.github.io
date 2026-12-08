@@ -8,7 +8,7 @@ tags:
   - glossary
 ---
 
-Terms that are specific to the model preset configuration and context tier management on this laptop. General llama.cpp/LLM vocabulary that applies across all Llama.cpp instances is defined once in [[Homelab/Platform/Local-AI-VM/Llama.cpp/Llama-cpp-glossary|the canonical Llama.cpp glossary]] — link there instead of redefining it here.
+Terms that are specific to the model preset configuration and context tier management on this laptop. General llama.cpp/LLM vocabulary that applies across all Llama.cpp instances is defined once in [[Homelab/Platform/Local-AI-VM/Llama-cpp/Llama-cpp-glossary|the canonical Llama.cpp glossary]] — link there instead of redefining it here.
 
 ---
 
@@ -83,7 +83,7 @@ Moving a full KV cache from VRAM to system RAM is expensive:
 - **Qwen3.5-9B:** 6.2x generation slowdown
 - **Qwen3.5-4B:** 10x generation slowdown
 
-This is why the Max context tiers keep `no-kv-offload` off. See [[Local AI Model Presets and Context Tuning (Laptop)#VRAM versus RAM Cache Benchmark|the VRAM versus RAM benchmark]] for full results.
+This is why the Max context tiers keep `no-kv-offload` off. See [[Daily-driver-laptop/Llama-cpp/Local-AI-Model-Presets-and-Context-Tuning#VRAM versus RAM Cache Benchmark|the VRAM versus RAM benchmark]] for full results.
 
 ## Job Presets
 

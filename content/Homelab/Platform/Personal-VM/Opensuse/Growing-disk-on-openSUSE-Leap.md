@@ -66,7 +66,7 @@ Typical Leap layout:
 **The key question:** is there free space directly after the root partition?
 
 - **Root is the last partition** → go to [Path A](#path-a-root-is-the-last-partition).
-- **Swap (or another partition) sits after root** → go to [Path B](#path-b-swap-sits-after-root).
+- **Swap (or another partition) sits after root** → go to [[#Path B: Swap partition after root|Path B]].
 
 If you use LVM, grow the partition, then run `pvresize` and `lvextend -r -l +100%FREE /dev/<vg>/<lv>`.
 
@@ -263,4 +263,4 @@ Then either:
 # References
 
 - [[Homelab/Platform/Personal-VM/Opensuse/Opensuse-glossary|openSUSE Glossary]]
-- [[Homelab/Software/Proxmox/Installing Proxmox on a Wi-Fi-Only Machine|Proxmox]]
+- [[Homelab/Software/Proxmox/Index|Proxmox]]

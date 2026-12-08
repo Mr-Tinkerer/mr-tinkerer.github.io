@@ -29,4 +29,4 @@ The `Limit` field was misinterpreted as an end address, causing a DHCP lease to 
 
 Correcting the `Limit` value to the proper count fixed the pool boundary issue for subsequent leases.
 
-See [[Homelab/Software/OpenWrt/Dhcp-and-dns-configuration#DHCP server range|DHCP and DNS configuration]] for the actual configuration location, including the device that first surfaced the `Limit`-vs-end-address misunderstanding.
+See [[Homelab/Software/OpenWrt/OpenWrt DHCP and DNS Configuration on OpenWrt Router#DHCP server range|DHCP and DNS configuration]] for the actual configuration location, including the device that first surfaced the `Limit`-vs-end-address misunderstanding.

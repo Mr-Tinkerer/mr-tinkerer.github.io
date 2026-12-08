@@ -31,4 +31,4 @@ The libvirt and QEMU/KVM virtualization infrastructure used across multiple syst
 
 Llama.cpp installation, build concepts, and model terminology that apply across multiple Llama.cpp instances. Note that machine-specific benchmarks and hardware tuning remain in their respective buckets.
 
-- [[Llama.cpp/Llama-cpp-glossary|Glossary]]
+- [[Generic-Info/Llama-cpp/Llama-cpp-glossary|Glossary]]

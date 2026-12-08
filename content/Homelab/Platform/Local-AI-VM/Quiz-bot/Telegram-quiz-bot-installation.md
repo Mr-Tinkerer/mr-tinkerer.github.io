@@ -17,8 +17,8 @@ This page installs the [[Telegram-quiz-bot-overview|Telegram quiz bot]] on the L
 
 ## Prerequisites
 
-- **llama.cpp:** `llama-server` built and installed as in [[Homelab/Platform/Local-AI-VM/Llama.cpp/Build-and-cpu-tuning|Llama.cpp build and CPU tuning]].
-- **llama-server unit:** The router service from [[Homelab/Platform/Local-AI-VM/Llama.cpp/Serving-as-a-service|Llama.cpp serving as a service]], listening on `127.0.0.1:9931`.
+- **llama.cpp:** `llama-server` built and installed as in [[Homelab/Platform/Local-AI-VM/Llama-cpp/Build-and-cpu-tuning|Llama.cpp build and CPU tuning]].
+- **llama-server unit:** The router service from [[Homelab/Platform/Local-AI-VM/Llama-cpp/Serving-as-a-service|Llama.cpp serving as a service]], listening on `127.0.0.1:9931`.
 - **Model:** A GGUF model for the `Quizzer` preset. The tested model is Qwen3.5-2B, Q4_K_M.
 - **Python 3:** Standard library only; tested on Python 3.14.
 - **Telegram account:** Used to create the bot through @BotFather.

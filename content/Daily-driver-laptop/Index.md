@@ -48,9 +48,9 @@ How this laptop consumes storage from the home NAS: mounting its share on demand
 
 Local LLM inference on the laptop's RTX 5060: the prebuilt package, the `llama-server` router with its preset file, per-model context tiers, and GPU benchmarks.
 
-- [[Llama.cpp/Llama-cpp-glossary|Glossary]]
-- [[Llama.cpp/Index|Llama.cpp on Gigabyte Gaming A16 overview]]
-- [[Llama.cpp/Local-AI-Model-Presets-and-Context-Tuning|Local AI model presets and context tuning]]
+- [[Daily-driver-laptop/Llama-cpp/Llama-cpp-glossary|Glossary]]
+- [[Daily-driver-laptop/Llama-cpp/Index|Llama.cpp on Gigabyte Gaming A16 overview]]
+- [[Daily-driver-laptop/Llama-cpp/Local-AI-Model-Presets-and-Context-Tuning|Local AI model presets and context tuning]]
 
 # Hermes
 

@@ -24,13 +24,13 @@ The ARR (App Repository & Remote) stack is a collection of interconnected media 
 
 Overview of ARR stack service configuration and integration.
 
-- [[Homelab/Platform/Arrrrgh-VM/ARR stack Configuration on Arrrrgh Windows Server|ARR stack Configuration]]
+- [[Homelab/Platform/Arrrrgh-VM/ARR stack Configuration|ARR stack Configuration]]
 
 ### Prowlarr
 
 Indexer management and metadata coordination.
 
-- [[Homelab/Platform/Arrrrgh-VM/Prowlarr Setup|Prowlarr Setup]]
+- [[Homelab/Platform/Arrrrgh-VM/Prowlarr Setup on Arrrrgh Windows Server|Prowlarr Setup]]
 
 ### FlareSolverr
 
@@ -48,19 +48,19 @@ Torrent client for downloads.
 
 TV show management and automation.
 
-- [[Homelab/Platform/Arrrrgh-VM/Sonarr Setup|Sonarr Setup]]
+- [[Homelab/Platform/Arrrrgh-VM/Sonarr Setup on Arrrrgh Windows Server|Sonarr Setup]]
 
 ### Radarr
 
 Movie management and automation.
 
-- [[Homelab/Platform/Arrrrgh-VM/Radarr Setup|Radarr Setup]]
+- [[Homelab/Platform/Arrrrgh-VM/Radarr Setup on Arrrrgh Windows Server|Radarr Setup]]
 
 ### Bazarr
 
 Subtitle management service.
 
-- [[Homelab/Platform/Arrrrgh-VM/Bazarr Installation and Configuration on Arrrrgh VM|Bazarr Installation and Configuration]]
+- [[Homelab/Platform/Arrrrgh-VM/Bazarr Setup|Bazarr Installation and Configuration]]
 
 ---
 

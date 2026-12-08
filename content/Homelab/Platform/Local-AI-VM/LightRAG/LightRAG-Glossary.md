@@ -10,7 +10,7 @@ tags:
   - glossary
 ---
 
-Terms that are specific to the LightRAG and Docling RAG stack. General llama.cpp/LLM vocabulary that applies across all Llama.cpp instances is defined once in [[Homelab/Platform/Local-AI-VM/Llama.cpp/Llama-cpp-glossary|the canonical Llama.cpp glossary]] — link there instead of redefining it here.
+Terms that are specific to the LightRAG and Docling RAG stack. General llama.cpp/LLM vocabulary that applies across all Llama.cpp instances is defined once in [[Homelab/Platform/Local-AI-VM/Llama-cpp/Llama-cpp-glossary|the canonical Llama.cpp glossary]] — link there instead of redefining it here.
 
 ---
 

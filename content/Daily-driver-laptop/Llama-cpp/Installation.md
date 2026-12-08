@@ -66,7 +66,7 @@ Installation is performed via `pacman`.
 
 ### Installation Path Comparison
 
-This installation differs from the [[Homelab/Platform/Local-AI-VM/Llama.cpp/Build-and-cpu-tuning|Local-AI-VM's self-compiled build]]:
+This installation differs from the [[Homelab/Platform/Local-AI-VM/Llama-cpp/Build-and-cpu-tuning|Local-AI-VM's self-compiled build]]:
 
 - **Local-AI-VM:** CPU-only machine with `-march=native` compilation and stale-incremental-build troubleshooting
 - **Gigabyte Laptop:** Prebuilt packages with no local build directory history

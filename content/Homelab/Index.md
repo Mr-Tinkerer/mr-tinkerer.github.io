@@ -27,7 +27,7 @@ Software that runs directly on its own dedicated physical hardware rather than a
 - [[Homelab/Software/OpenWrt/OpenWrt Overview on Lenovo ThinkPad P52s|OpenWrt]] — the router OS: installation, Wi-Fi driver bring-up, enterprise Wi-Fi authentication, GRUB, SSH, DHCP/DNS, and system maintenance. (Glossary)
 - [[Homelab/Software/Nginx/Reverse-proxy-setup|Nginx]] — reverse proxy and HTTPS/private-CA setup for home lab services, running on the router. (Glossary)
 - [[Homelab/Software/Tailscale/Tailscale-setup|Tailscale]] — mesh VPN for reaching the home lab from outside the building, running on the router. (Glossary)
-- [[Homelab/Software/Proxmox/Installing Proxmox on a Wi-Fi-Only Machine|Proxmox]] — the hypervisor itself, including VM creation. (Glossary)
+- [[Homelab/Software/Proxmox/Index|Proxmox]] — the hypervisor itself, including VM creation. (Glossary)
 - [[Homelab/Software/OpenMediaVault/OpenMediaVault-Glossary|OpenMediaVault]] — the NAS OS: install, networking, the RAID/BTRFS storage pool, shares, SMART monitoring, and SSH hardening. (Glossary)
 
 ## Platform

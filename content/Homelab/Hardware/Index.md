@@ -26,7 +26,7 @@ OpenMediaVault-based network-attached storage providing file sharing, backups, a
 
 Documented hardware that was repaired or repurposed, including lessons learned.
 
-* [[Homelab/Hardware/Asus-X555q|Asus X555q (Failed Laptop)]]
+* [[Failed-laptop/Index|Asus X555q (Failed Laptop)]]
 
 # Desktop Builds
 

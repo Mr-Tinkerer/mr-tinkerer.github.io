@@ -14,4 +14,4 @@ tags:
 
 ## Broken backlinks after migration
 
-Claude Code introduced broken backlinks while migrating content into the vault (see [[Migration-process|Migration Process]]). Fix: told Claude to go back through the vault and fix any broken links it found, rather than fixing them by hand.
+Claude Code introduced broken backlinks while migrating content into the vault. Fix: told Claude to go back through the vault and fix any broken links it found, rather than fixing them by hand.

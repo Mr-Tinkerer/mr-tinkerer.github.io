@@ -21,7 +21,7 @@ AMD CPUs generally have this enabled already; Intel CPUs need `intel_iommu=on` a
 
 ## Firmware (BIOS) settings
 
-Reboot into the BIOS and look for `VT-d` (Intel) or `CBS` (AMD), plus an `IOMMU` option, if not already enabled. See [[Gigabyte-gaming-a16-ga6h-overview#Firmware / BIOS notes|this laptop's BIOS notes]] — its BIOS only exposes an "Intel (VMX) Virtualization Technology" toggle, no separate IOMMU option. If your BIOS has no visible IOMMU option either, boot into Linux and check with:
+Reboot into the BIOS and look for `VT-d` (Intel) or `CBS` (AMD), plus an `IOMMU` option, if not already enabled. See [[Gigabyte-gaming-a16-ga6h-overview#Firmware / BIOS Configuration|this laptop's BIOS notes]] — its BIOS only exposes an "Intel (VMX) Virtualization Technology" toggle, no separate IOMMU option. If your BIOS has no visible IOMMU option either, boot into Linux and check with:
 
 ```
 sudo dmesg | grep -i IOMMU

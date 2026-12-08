@@ -62,7 +62,7 @@ See [[Homelab/Platform/Local-AI-VM/LightRAG/LightRAG-and-Docling-Self-Hosted-RAG
 
 ## Glossary
 
-See [[Llama-cpp-glossary|Glossary]] for terms specific to running llama.cpp on the CPU-only Local-AI-VM.
+See [[Homelab/Platform/Local-AI-VM/Llama-cpp/Llama-cpp-glossary|Glossary]] for terms specific to running llama.cpp on the CPU-only Local-AI-VM.
 
 ### LightRAG-Specific Glossary
 

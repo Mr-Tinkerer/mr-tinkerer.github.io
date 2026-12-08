@@ -19,9 +19,9 @@ OpenWrt is the router OS running on the Lenovo ThinkPad P52s. Besides routing, i
 ## Pages in This Bucket
 
 - [[Homelab/Software/OpenWrt/Installation|Installation]] — Sequential walkthrough of picking OpenWrt and getting it running on hardware
-- [[Homelab/Software/OpenWrt/Wifi-driver-installation|Wi-Fi driver installation]]
-- [[Homelab/Software/OpenWrt/Enterprise-wifi-authentication|Enterprise Wi-Fi authentication]]
-- [[Homelab/Software/OpenWrt/Grub-boot-timeout|GRUB boot timeout]]
-- [[Homelab/Software/OpenWrt/Ssh-hardening|SSH hardening]]
-- [[Homelab/Software/OpenWrt/System-maintenance|System maintenance]]
-- [[Homelab/Software/OpenWrt/Dhcp-and-dns-configuration|DHCP and DNS configuration]]
+- [[Homelab/Software/OpenWrt/OpenWrt Wi-Fi Driver Installation on Lenovo ThinkPad P52s|Wi-Fi driver installation]]
+- [[Homelab/Software/OpenWrt/OpenWrt Enterprise Wi-Fi (WPA2-EAP) Authentication on Lenovo ThinkPad P52s|Enterprise Wi-Fi authentication]]
+- [[Homelab/Software/OpenWrt/OpenWrt GRUB Boot Timeout on Lenovo ThinkPad P52s|GRUB boot timeout]]
+- [[Homelab/Software/OpenWrt/OpenWrt SSH Hardening on Lenovo ThinkPad P52s|SSH hardening]]
+- [[Homelab/Software/OpenWrt/OpenWrt System Maintenance on Lenovo ThinkPad P52s|System maintenance]]
+- [[Homelab/Software/OpenWrt/OpenWrt DHCP and DNS Configuration on OpenWrt Router|DHCP and DNS configuration]]

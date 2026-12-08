@@ -42,7 +42,7 @@ Dedicated AI inference platform hosting Llama.cpp for local LLM serving, Open-We
 
 ### Services
 
-- [[Homelab/Platform/Local-AI-VM/Llama.cpp|Llama.cpp]]
+- [[Homelab/Platform/Local-AI-VM/Llama-cpp|Llama.cpp]]
 - [[Homelab/Platform/Local-AI-VM/Open-webui|Open-WebUI]]
 - [[Homelab/Platform/Local-AI-VM/Searxng|SearXNG]]
 - [[Homelab/Platform/Local-AI-VM/Quiz-bot/Telegram-quiz-bot-overview|Telegram Quiz Bot]]

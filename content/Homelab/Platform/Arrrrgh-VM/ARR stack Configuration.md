@@ -83,7 +83,7 @@ $folders | ForEach-Object {
 
 ### Prowlarr
 
-See [[Homelab/Platform/Arrrrgh-VM/Prowlarr Setup|Prowlarr]] for detailed configuration.
+See [[Homelab/Platform/Arrrrgh-VM/Prowlarr Setup on Arrrrgh Windows Server|Prowlarr]] for detailed configuration.
 
 ### FlareSolverr
 
@@ -95,15 +95,15 @@ See [[Homelab/Platform/Arrrrgh-VM/Deluge Setup|Deluge]] for detailed configurati
 
 ### Sonarr
 
-See [[Homelab/Platform/Arrrrgh-VM/Sonarr Setup|Sonarr]] for detailed configuration.
+See [[Homelab/Platform/Arrrrgh-VM/Sonarr Setup on Arrrrgh Windows Server|Sonarr]] for detailed configuration.
 
 ### Radarr
 
-See [[Homelab/Platform/Arrrrgh-VM/Radarr Setup|Radarr]] for detailed configuration.
+See [[Homelab/Platform/Arrrrgh-VM/Radarr Setup on Arrrrgh Windows Server|Radarr]] for detailed configuration.
 
 ### Bazarr
 
-See [[Homelab/Platform/Arrrrgh-VM/Bazarr Installation and Configuration on Arrrrgh VM|Bazarr Installation and Configuration]] for detailed configuration.
+See [[Homelab/Platform/Arrrrgh-VM/Bazarr Setup|Bazarr Installation and Configuration]] for detailed configuration.
 
 ---
 

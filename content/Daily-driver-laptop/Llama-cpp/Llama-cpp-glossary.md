@@ -7,7 +7,7 @@ tags:
   - glossary
 ---
 
-Terms that are specific to running llama.cpp with GPU acceleration on this laptop (GPU offload, VRAM management, power profiles). General llama.cpp/LLM vocabulary that applies across all Llama.cpp instances is defined once in [[Generic-Info/Llama.cpp/Llama-cpp-glossary|the canonical Llama.cpp glossary]] — link there instead of redefining it here.
+Terms that are specific to running llama.cpp with GPU acceleration on this laptop (GPU offload, VRAM management, power profiles). General llama.cpp/LLM vocabulary that applies across all Llama.cpp instances is defined once in [[Generic-Info/Llama-cpp/Llama-cpp-glossary|the canonical Llama.cpp glossary]] — link there instead of redefining it here.
 
 ---
 
@@ -21,7 +21,7 @@ Video RAM — memory on the GPU itself, separate from system RAM. On this laptop
 
 ## `-nkvo` / `--no-kv-offload`
 
-Forces the KV cache to stay in system RAM even while model layers are offloaded to the GPU, instead of following the layers into VRAM by default. Frees up VRAM for more layers or a larger context, at the cost of an added PCIe round-trip per token. See [[Gigabyte-LLama-Benchmarks#`-nkvo` vs. context size|the `-nkvo` sweep]] for the measured crossover point on this laptop.
+Forces the KV cache to stay in system RAM even while model layers are offloaded to the GPU, instead of following the layers into VRAM by default. Frees up VRAM for more layers or a larger context, at the cost of an added PCIe round-trip per token. See [[Daily-driver-laptop/Llama-cpp/Gigabyte-LLama-Benchmarks#`-nkvo` vs. context size — Llama 3.1 8B, `-ngl 999`|the `-nkvo` sweep]] for the measured crossover point on this laptop.
 
 ## `-fa` / `--flash-attn`
 
@@ -37,11 +37,11 @@ The GPU compute backend llama.cpp loads when a CUDA-capable NVIDIA GPU is detect
 
 ## mmproj / `--mmproj`
 
-A multimodal projector file required for vision models to accept images. llama.cpp's router only treats a model as multimodal when the model lives in a subfolder containing the model `.gguf` and a second file whose name starts with `mmproj`. The projector must match the model weights; a mismatched projector fails to load or produces garbage output. See [[Local AI Model Presets and Context Tuning (Laptop)#Vision Projectors|the vision projector section]] for the specific projectors used on this laptop.
+A multimodal projector file required for vision models to accept images. llama.cpp's router only treats a model as multimodal when the model lives in a subfolder containing the model `.gguf` and a second file whose name starts with `mmproj`. The projector must match the model weights; a mismatched projector fails to load or produces garbage output. See [[Daily-driver-laptop/Llama-cpp/Local-AI-Model-Presets-and-Context-Tuning#Vision Projectors|the vision projector section]] for the specific projectors used on this laptop.
 
 ## Context Tiers
 
-Per-model context size configurations organized into three tiers: Small (1/3 of maximum), Medium (2/3 of maximum), and Max (full usable value). The Max tier keeps the KV cache in VRAM for optimal performance, while smaller tiers allow more headroom for a second model when using `--models-max 2`. See [[Local AI Model Presets and Context Tuning (Laptop)#Context Tiers|the context tiers table]] for the specific values used on this laptop.
+Per-model context size configurations organized into three tiers: Small (1/3 of maximum), Medium (2/3 of maximum), and Max (full usable value). The Max tier keeps the KV cache in VRAM for optimal performance, while smaller tiers allow more headroom for a second model when using `--models-max 2`. See [[Daily-driver-laptop/Llama-cpp/Local-AI-Model-Presets-and-Context-Tuning#Context Tiers|the context tiers table]] for the specific values used on this laptop.
 
 ### Context Tier Examples
 
@@ -65,4 +65,4 @@ Moving a full KV cache from VRAM to system RAM is expensive. Benchmarks on this 
 - **Qwen3.5-9B:** 6.2x generation slowdown (34.8 t/s in VRAM → 5.6 t/s in RAM)
 - **Qwen3.5-4B:** 10x generation slowdown (27.9 t/s in VRAM → 2.8 t/s in RAM)
 
-This is why the Max context tiers keep `no-kv-offload` off. See [[Local AI Model Presets and Context Tuning (Laptop)#VRAM versus RAM Cache Benchmark|the VRAM versus RAM benchmark]] for full results.
+This is why the Max context tiers keep `no-kv-offload` off. See [[Daily-driver-laptop/Llama-cpp/Local-AI-Model-Presets-and-Context-Tuning#VRAM versus RAM Cache Benchmark|the VRAM versus RAM benchmark]] for full results.

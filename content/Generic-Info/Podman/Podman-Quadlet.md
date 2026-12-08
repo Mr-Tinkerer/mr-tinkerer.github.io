@@ -83,7 +83,7 @@ loginctl enable-linger ai   # boot-start without login
 
 ---
 
-## Optional <stack>.target
+## Optional Stack Target Unit
 
 A `.target` unit (in `~/.config/systemd/user/`) groups the containers for start/stop-as-one:
 

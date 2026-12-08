@@ -16,7 +16,7 @@ Both llama.cpp hosts, the Local-AI VM (Dell OptiPlex) and the [[Daily-driver-lap
 
 ## Unified llama-server Services
 
-Each machine runs a single `llama-server` router instead of one service per model. The router loads models on demand from a [[Homelab/Platform/Local-AI-VM/Llama.cpp/Llama-cpp-glossary|preset file]], so every model is addressed through the same port (`9931`) by its preset name.
+Each machine runs a single `llama-server` router instead of one service per model. The router loads models on demand from a [[Homelab/Platform/Local-AI-VM/Llama-cpp/Llama-cpp-glossary|preset file]], so every model is addressed through the same port (`9931`) by its preset name.
 
 **Service units:**
 
@@ -28,7 +28,7 @@ Each machine runs a single `llama-server` router instead of one service per mode
 - [Local-AI VM presets.ini](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Homelab/Local-AI%20VM/Service/presets.ini)
 - [Daily-driver laptop presets.ini](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Daily%20Driver%20Laptop/Local%20AI/presets.ini)
 
-The laptop's preset tiers and context sizes are documented in [[Daily-driver-laptop/Llama.cpp/Local-AI-Model-Presets-and-Context-Tuning|Local AI model presets and context tuning]]. The Local-AI VM unit is described in [[Homelab/Platform/Local-AI-VM/Llama.cpp/Serving-as-a-service|Llama.cpp serving as a service]].
+The laptop's preset tiers and context sizes are documented in [[Daily-driver-laptop/Llama-cpp/Local-AI-Model-Presets-and-Context-Tuning|Local AI model presets and context tuning]]. The Local-AI VM unit is described in [[Homelab/Platform/Local-AI-VM/Llama-cpp/Serving-as-a-service|Llama.cpp serving as a service]].
 
 ---
 

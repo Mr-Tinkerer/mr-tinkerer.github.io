@@ -31,4 +31,4 @@ Because this TLD isn't a registered public domain, only a private certificate au
 
 Custom hostname records are added on the router, mapping each home lab device to a friendly name under `.uhhhhh`, e.g., `omv.uhhhhh` for the NAS and `pve.uhhhhh` for the Proxmox host (fronted by Nginx so the port doesn't need to be typed).
 
-See [[Homelab/Software/OpenWrt/Dhcp-and-dns-configuration|DHCP and DNS configuration]] for where these records are configured.
+See [[Homelab/Software/OpenWrt/OpenWrt DHCP and DNS Configuration on OpenWrt Router|DHCP and DNS configuration]] for where these records are configured.

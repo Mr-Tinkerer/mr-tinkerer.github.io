@@ -38,6 +38,6 @@ Under `network → Interfaces`, switch the interface from DHCP to a static addre
 
 ### DNS Configuration
 
-Point the DNS server at the router, which also runs [[Homelab/Software/OpenWrt/Dhcp-and-dns-configuration|the home lab's custom DNS]].
+Point the DNS server at the router, which also runs [[Homelab/Software/OpenWrt/OpenWrt DHCP and DNS Configuration on OpenWrt Router|the home lab's custom DNS]].
 
 See [[Homelab/Software/OpenMediaVault/Quick-fixes|Quick fixes]] for post-install cleanup.
