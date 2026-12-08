@@ -45,13 +45,27 @@ Privacy-focused metasearch engine that aggregates results from multiple search p
 
 - [[Homelab/Platform/Local-AI-VM/Searxng|SearXNG]]
 
+### Telegram Quiz Bot
+
+Python script that quizzes on Obsidian school notes over Telegram, using the `Quizzer` preset on the local `llama-server`. It replaces the quiz-agent goal of the archived LightRAG stack.
+
+- [[Homelab/Platform/Local-AI-VM/Quiz-bot/Telegram-quiz-bot-glossary|Telegram Quiz Bot Glossary]]
+- [[Homelab/Platform/Local-AI-VM/Quiz-bot/Telegram-quiz-bot-overview|Telegram Quiz Bot Overview]]
+- [[Homelab/Platform/Local-AI-VM/Quiz-bot/Telegram-quiz-bot-installation|Telegram Quiz Bot Installation]]
+
+### LightRAG (Archived)
+
+Self-hosted LightRAG and Docling RAG stack. Archived because the quiz bot reads raw note files directly; the files are kept in [Project-Dump/Archives/RAG](https://github.com/Mr-Tinkerer/Project-Dump/tree/main/Archives/RAG).
+
+- [[Homelab/Platform/Local-AI-VM/LightRAG/Index|LightRAG]]
+
 ---
 
 ## Service Dependencies
 
 All services run as Podman containers on Fedora, following the Podman over Docker architecture. Services communicate via a shared Podman network.
 
-Llama.cpp serves as the primary inference engine, with Open-WebUI providing the user interface and SearXNG offering search capabilities. The inference workload determines resource allocation priorities.
+Llama.cpp serves as the primary inference engine, with Open-WebUI providing the user interface and SearXNG offering search capabilities. `llama-server` listens on `127.0.0.1:9931` only; Open-WebUI (host networking) and the quiz bot reach it over loopback. See [[Homelab/Platform/Local-AI-VM/Llama.cpp/LLM Services Configuration and API Setup on Local-AI VM (Fedora)#Localhost-Only Binding|localhost-only binding]]. The inference workload determines resource allocation priorities.
 
 ---
 

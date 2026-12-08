@@ -14,7 +14,7 @@ tags:
 
 This page documents the LightRAG and Docling self-hosted RAG stack deployed on the Local-AI-VM Fedora platform. The stack uses LightRAG as the RAG server, docling-serve as the document parser, and three local llama.cpp model roles served through a single router.
 
-The RAG stack was later archived after the realization that direct .md file access better served the original goal of a quiz agent over an Obsidian notes vault. The deployed architecture remains in place but is not the active focus.
+**Status: archived.** The original goal of the stack was an agent that quizzes on the Obsidian school notes. Ingesting the vault's Markdown and images while keeping their links intact was more work than the goal required, and reading raw note files directly serves it equally well, so the stack is disabled. Its files moved to [Project-Dump/Archives/RAG](https://github.com/Mr-Tinkerer/Project-Dump/tree/main/Archives/RAG), and the quiz goal is now served by the [[Homelab/Platform/Local-AI-VM/Quiz-bot/Telegram-quiz-bot-overview|Telegram quiz bot]].
 
 ---
 

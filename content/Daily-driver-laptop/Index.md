@@ -7,7 +7,7 @@ tags:
 
 # Daily Driver Laptop
 
-This domain covers the daily-driver laptop (not the separate failed/broken Asus laptop documented elsewhere in this vault): its hardware, the Windows gaming VM set up on it with GPU passthrough, and how backup storage is consumed from the home NAS on it.
+This domain covers the daily-driver laptop (not the separate failed/broken Asus laptop documented elsewhere in this vault): its hardware, the Windows gaming VM set up on it with GPU passthrough, how backup storage is consumed from the home NAS on it, and the local AI and developer tools that run on it.
 
 At this point, there aren't enough Hardware entries (only one) alongside Software/Logical entries to trigger the Hardware/Software/Logical bucket split (§3) — buckets stay flat at the domain root.
 
@@ -37,12 +37,31 @@ A Windows 10 VM with GPU passthrough (VFIO), set up so playing games or running 
   - [[Windows-Gaming-VM/GPU-Passthrough/Pt 7, Automating-with-libvirt-hooks|Pt 7, Automating with libvirt hooks]]
 - [[Windows-Gaming-VM/Post-install-tweaks|Post-install tweaks]]
 
-
-
 # NAS-Backup
 
 How this laptop consumes storage from the home NAS: mounting its share on demand and automatically backing up Documents to it.
 
 - [[NAS-Backup/Nas-backup-glossary|Glossary]]
 - [[NAS-Backup/Automated-document-backup|Automated document backup]]
-- [[Daily-driver-laptop/Software/Hermes/Hermes Agent Desktop Installation on CachyOS|Hermes]] — Hermes Agent desktop installation on CachyOS. (Glossary)
+
+# Llama.cpp
+
+Local LLM inference on the laptop's RTX 5060: the prebuilt package, the `llama-server` router with its preset file, per-model context tiers, and GPU benchmarks.
+
+- [[Llama.cpp/Llama-cpp-glossary|Glossary]]
+- [[Llama.cpp/Index|Llama.cpp on Gigabyte Gaming A16 overview]]
+- [[Llama.cpp/Local-AI-Model-Presets-and-Context-Tuning|Local AI model presets and context tuning]]
+
+# Hermes
+
+The Hermes Agent desktop app, pointed at the local `llama-server` through a custom endpoint.
+
+- [[Hermes/Hermes glossary|Glossary]]
+- [[Hermes/Hermes Desktop Installation and Configuration|Hermes Agent desktop installation on CachyOS]]
+
+# Claude-Code
+
+Claude Code CLI customizations on the laptop, currently a hook that sends Niri desktop notifications when a session finishes or needs input.
+
+- [[Claude-Code/Claude-Code-glossary|Glossary]]
+- [[Claude-Code/Claude-Code-desktop-notifications-on-Niri|Claude Code desktop notifications on Niri]]

@@ -34,7 +34,7 @@ Fedora-based platform for local AI inference and related services.
 
 ### Role
 
-Dedicated AI inference platform hosting Llama.cpp for local LLM serving, Open-WebUI for chat interfaces, and SearXNG for search.
+Dedicated AI inference platform hosting Llama.cpp for local LLM serving, Open-WebUI for chat interfaces, SearXNG for search, and a Telegram quiz bot for studying notes.
 
 ### Guest OS
 
@@ -45,6 +45,7 @@ Dedicated AI inference platform hosting Llama.cpp for local LLM serving, Open-We
 - [[Homelab/Platform/Local-AI-VM/Llama.cpp|Llama.cpp]]
 - [[Homelab/Platform/Local-AI-VM/Open-webui|Open-WebUI]]
 - [[Homelab/Platform/Local-AI-VM/Searxng|SearXNG]]
+- [[Homelab/Platform/Local-AI-VM/Quiz-bot/Telegram-quiz-bot-overview|Telegram Quiz Bot]]
 
 ## Personal VM
 

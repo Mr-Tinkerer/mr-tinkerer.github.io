@@ -1,68 +1,66 @@
 ---
-title: LLMs Other Tweaks
-description: Additional configuration and setup notes for LLM services including llama-server and LightRAG.
+title: LLM Services Configuration and API Setup on Local-AI VM (Fedora)
+description: Unified llama-server router services on the Local-AI VM and the daily-driver laptop, their localhost-only binding, and the removal of llama-server API keys.
 tags:
   - Homelab
   - LLM
   - llama-server
-  - LightRAG
   - API
 ---
 
 ## Overview
 
-This entry documents additional tweaks and configurations for LLM services, including unified llama-server services for multiple systems, API key management, and authentication setup for LightRAG.
+Both llama.cpp hosts, the Local-AI VM (Dell OptiPlex) and the [[Daily-driver-laptop/Index|daily-driver laptop]], run `llama-server` in router mode from one systemd user unit and one preset file each. Both servers listen on `127.0.0.1` only and run without an API key.
 
 ---
 
-## Unified llama-Server Services
+## Unified llama-server Services
 
-### Service Consolidation
+Each machine runs a single `llama-server` router instead of one service per model. The router loads models on demand from a [[Homelab/Platform/Local-AI-VM/Llama.cpp/Llama-cpp-glossary|preset file]], so every model is addressed through the same port (`9931`) by its preset name.
 
-Combined all `llama-server` services into one configuration for both the Dell Optiplex and Daily Driver Laptop systems. This centralizes management and ensures consistent configuration across environments.
+**Service units:**
 
-- [Dell Optiplex llama-server.service](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Homelab/Local-AI%20VM/Service/llama-server.service)
-- [Daily Driver Laptop llama-server.service](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Daily%20Driver%20Laptop/Local%20AI/Services/llama-server.service)
+- [Local-AI VM llama-server.service](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Homelab/Local-AI%20VM/Service/llama-server.service)
+- [Daily-driver laptop llama-server.service](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Daily%20Driver%20Laptop/Local%20AI/Services/llama-server.service)
 
-### Prefix Configuration
+**Preset files:**
 
-Setup prefixes for system identification:
+- [Local-AI VM presets.ini](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Homelab/Local-AI%20VM/Service/presets.ini)
+- [Daily-driver laptop presets.ini](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Daily%20Driver%20Laptop/Local%20AI/presets.ini)
 
-- [Dell Optiplex presets.ini](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Homelab/Local-AI%20VM/Service/presets.ini)
-- [Daily Driver Laptop presets.ini](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Daily%20Driver%20Laptop/Local%20AI/presets.ini)
-
-These presets allow the services to distinguish between different deployment environments.
+The laptop's preset tiers and context sizes are documented in [[Daily-driver-laptop/Llama.cpp/Local-AI-Model-Presets-and-Context-Tuning|Local AI model presets and context tuning]]. The Local-AI VM unit is described in [[Homelab/Platform/Local-AI-VM/Llama.cpp/Serving-as-a-service|Llama.cpp serving as a service]].
 
 ---
 
-## API Key Management
+## Localhost-Only Binding
 
-### llama.cpp API Keys
+Both units pass `--host 127.0.0.1`, so neither server accepts connections from the LAN or Tailscale.
 
-Set API keys for llama.cpp on both systems:
+**Local-AI VM:** Every client runs on the VM itself. Open WebUI uses `Network=host` and reaches the server on `127.0.0.1:9931`, and the [[Homelab/Platform/Local-AI-VM/Quiz-bot/Telegram-quiz-bot-overview|Telegram quiz bot]] calls `http://127.0.0.1:9931/v1/chat/completions`.
 
-- [Dell Optiplex llama-server.service](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Homelab/Local-AI%20VM/Service/llama-server.service)
-- [Daily Driver Laptop llama-server.service](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Daily%20Driver%20Laptop/Local%20AI/Services/llama-server.service)
+**Daily-driver laptop:** The laptop previously also listened on its LAN address (`--host 127.0.0.1,10.10.0.11`) so it could temporarily take inference work off the Local-AI VM for the LightRAG stack. With [[Homelab/Platform/Local-AI-VM/LightRAG/Index|LightRAG archived]], no remote client remains.
 
-API keys provide authentication for external services accessing the llama.cpp API.
-
-### LightRAG API Keys
-
-Set API keys for LightRAG service and reference the llama.cpp API keys in the `.env` file:
-
-- [LightRAG .env](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Homelab/Local-AI%20VM/RAG/.env)
-
-This allows LightRAG to authenticate with llama.cpp for model inference.
+Browser access to the Local-AI VM goes through Open WebUI on port `8080`, which Nginx publishes as `LLMs.uhhhhh` (see [[Homelab/Software/Nginx/Reverse-proxy-setup|Nginx reverse proxy setup]]). The raw `llama-server` API is never exposed.
 
 ---
 
-## LightRAG Authentication
+## API Keys
 
-### Account Setup
+Both `llama-server` units run without `--api-key`. A key only protects the API from other hosts, and the localhost-only binding already prevents any remote connection.
 
-Setup authentication accounts for LightRAG service in the `.env` configuration file:
+**Previous configuration:** API keys were set on both servers while the laptop served the LightRAG stack over the LAN, and LightRAG's `.env` carried the matching key. That configuration, including LightRAG's own account and API key settings, is documented in [[Homelab/Platform/Local-AI-VM/LightRAG/Auth-and-API-Keys|LightRAG auth and API keys]]. The archived files are in [Project-Dump/Archives/RAG](https://github.com/Mr-Tinkerer/Project-Dump/tree/main/Archives/RAG).
 
-- [LightRAG .env](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Homelab/Local-AI%20VM/RAG/.env)
+> [!warning] **Caveat: Re-exposing the API**
+> Binding either server to a LAN or Tailscale address again makes the unauthenticated API reachable by every device on that network. Add `--api-key` back to the unit before changing `--host`.
 
-Authentication ensures only authorized users can access LightRAG functionality.
+---
+
+## Verification
+
+On either machine, confirm the server listens only on the loopback address:
+
+```bash
+ss -tlnp | grep 9931
 ```
+
+The listening address must be `127.0.0.1:9931`. A request from another host to port `9931` must be refused.

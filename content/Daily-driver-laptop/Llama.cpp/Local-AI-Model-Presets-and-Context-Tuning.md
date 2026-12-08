@@ -39,6 +39,15 @@ llama-server --host 127.0.0.1,10.10.0.11 --port 9931 --no-ui --models-max 1 \
 
 Target command after this work: `--models-max 2` and no `--models-dir`, so only deliberately defined presets show up in `/v1/models`.
 
+Current command in the maintained [llama-server.service](https://github.com/Mr-Tinkerer/Project-Dump/blob/main/Daily%20Driver%20Laptop/Local%20AI/Services/llama-server.service):
+
+```bash
+llama-server --host 127.0.0.1 --port 9931 --no-ui --models-max 2 \
+  --sleep-idle-seconds 180 --models-preset %h/Projects/LLMs/presets.ini
+```
+
+**Localhost only, no API key:** The LAN listener (`10.10.0.11`) and `--api-key` were removed. The LAN listener existed so the laptop could temporarily take inference work off the Local-AI VM for LightRAG; with LightRAG archived, no remote client remains. See [[Homelab/Platform/Local-AI-VM/Llama.cpp/LLM Services Configuration and API Setup on Local-AI VM (Fedora)#Localhost-Only Binding|localhost-only binding]].
+
 ---
 
 ## Model Cleanup
