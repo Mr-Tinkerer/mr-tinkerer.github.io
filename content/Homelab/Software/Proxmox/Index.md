@@ -45,4 +45,11 @@ Proxmox manages multiple VM types:
 - **KVM VMs:** Full virtualization for Windows, Linux, and other operating systems
 - **LXC Containers:** Lightweight containers for services and applications
 - **GPU Passthrough:** Direct GPU access for VMs requiring hardware acceleration
-```
+
+---
+
+## Backups
+
+Guest backups go to the [[Homelab/Platform/PBS-VM/Index|PBS VM]] every six hours, which stores them on the OpenMediaVault NAS instead of the `local` pool.
+
+- [[Homelab/Software/Proxmox/Proxmox Backups to PBS on Proxmox Hypervisor|Proxmox Backups to PBS]]

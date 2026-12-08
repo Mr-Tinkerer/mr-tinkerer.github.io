@@ -62,6 +62,20 @@ Personal workspace providing desktop functionality and personal services.
 ### Services
 
 - [[Homelab/Platform/Personal-VM/Homepage|Homepage]]
+- [[Homelab/Platform/Personal-VM/Syncthing/Syncthing-setup-on-Personal-VM|Syncthing]]
+
+## PBS VM
+
+Proxmox Backup Server appliance that stores scheduled backups of every other guest on the OpenMediaVault NAS.
+
+### Role
+
+Backup target for Proxmox VE, receiving snapshot backups every six hours and pruning, verifying, and garbage-collecting them nightly.
+
+### Guest OS and Service
+
+- [[Homelab/Platform/PBS-VM/Index|PBS VM Overview]]
+- [[Homelab/Platform/PBS-VM/Proxmox-Backup-Server/Proxmox-backup-server-glossary|Proxmox Backup Server Glossary]]
 
 ## Platform Architecture
 

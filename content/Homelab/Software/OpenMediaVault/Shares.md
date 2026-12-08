@@ -13,9 +13,11 @@ This page covers configuring OpenMediaVault shares, AutoFS mounting, SMART monit
 
 ## Shared Folders and NFS
 
-Each planned share (ISOs, Documents, PC Backups, PBS, LLMs) was created as an OMV shared folder on the BTRFS pool, given a dedicated user with owner access, and exported as an NFS share.
+Each planned share (ISOs, Documents, PC Backups, PBS, LLMs, syncthing) was created as an OMV shared folder on the BTRFS pool, given a dedicated user with owner access, and exported as an NFS share.
 
 Clients mount shares with the standard `mount -t nfs <OMV-IP>:/<share> <mountpoint>` syntax. Each mounted share was verified writable before reliance.
+
+**Consumers:** The `PBS` share backs the Proxmox Backup Server datastore ([[Homelab/Platform/PBS-VM/Proxmox-Backup-Server/Setup/Pt 3, PBS-nfs-datastore-and-maintenance-jobs|PBS Setup Pt 3]]). The `syncthing` share holds the Personal VM's Syncthing folders ([[Homelab/Platform/Personal-VM/Syncthing/Syncthing-setup-on-Personal-VM|Syncthing Setup]]).
 
 ## AutoFS
 

@@ -39,7 +39,7 @@ BTRFS's background integrity checker — it reads every stored block, recomputes
 
 ## NFS
 
-Network File System — a protocol for sharing directories over a network so remote clients can mount them as if they were local. This is used to expose OMV's shared folders (ISOs, Documents, PC Backups, PBS, LLMs) to the rest of the home lab: each share is exported as its own NFS mount, restricted to the client IPs or subnets that should be allowed, so machines can read and write to the NAS without having to copy files around by hand. See [[Homelab/Software/OpenMediaVault/Shares|Shares]] for how NFS shares are set up, and [NFS (Wikipedia)](https://en.wikipedia.org/wiki/Network_File_System).
+Network File System — a protocol for sharing directories over a network so remote clients can mount them as if they were local. This is used to expose OMV's shared folders (ISOs, Documents, PC Backups, PBS, LLMs, syncthing) to the rest of the home lab: each share is exported as its own NFS mount, restricted to the client IPs or subnets that should be allowed, so machines can read and write to the NAS without having to copy files around by hand. See [[Homelab/Software/OpenMediaVault/Shares|Shares]] for how NFS shares are set up, and [NFS (Wikipedia)](https://en.wikipedia.org/wiki/Network_File_System).
 
 ## AutoFS
 

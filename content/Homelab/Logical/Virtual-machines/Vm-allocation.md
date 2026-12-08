@@ -22,6 +22,7 @@ Proxmox is the software used to host these VMs, but the scheme of which VM does 
 | Productivity VM | Nextcloud, Stirling PDF, ConvertX | Debian | Runs Podman for all its containers |
 | Personal VM | Homepage dashboard and other personal-use services | openSUSE | Ships with `firewalld` and SELinux both enabled by default — see the openSUSE Gotchas page for the gotchas this caused |
 | Local AI VM | Local LLM inference (llama.cpp) and its web front-ends (Open WebUI, SearXNG) | Fedora | CPU set to `host` passthrough mode so the guest sees the physical CPU's real instruction set (AVX2), instead of a generic profile that might not include it — see the Fedora CPU configuration page |
+| PBS VM | Proxmox Backup Server, the backup target for every other guest | Proxmox Backup Server 4.2 (Debian-based appliance) | VMID `107`, 2 cores, 4096 MiB RAM, 32 GB disk; datastore on the NAS. See [[Homelab/Platform/PBS-VM/Index\|PBS VM]] |
 | Arrrrgh VM | Media/download-stack services (planned; nothing configured yet) | Windows Server 2022 | Sized smaller (4GB RAM / 32GB storage) than the shared VM baseline. Only the guest OS has been installed so far |
 
 ## Access Configuration

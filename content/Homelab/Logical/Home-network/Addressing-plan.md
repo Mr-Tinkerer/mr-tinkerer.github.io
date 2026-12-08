@@ -41,6 +41,10 @@ A `/28` subnet mask was chosen over the default `/24`:
 | Router (ThinkPad / OpenWrt) LAN | `10.10.0.14/28` |
 | Proxmox host (`vmbr0`) | `10.10.0.12` |
 | NAS (OpenMediaVault) | `10.10.0.13` |
-| DHCP pool (other clients) | starts at `10.10.0.6` - ends at `10.10.0.10` |
+| PBS VM (Proxmox Backup Server) | `10.10.0.7` |
+| Jellyfin LXC | `10.10.0.6` |
+| DHCP pool (other clients) | starts at `10.10.0.8`, ends at `10.10.0.10` |
 
-Windows and other DHCP clients pick up addresses from the low end of the pool automatically (the first Windows 11 test picked up `10.10.0.6`).
+Windows and other DHCP clients pick up addresses from the low end of the pool automatically (the first Windows 11 test picked up `10.10.0.6` under the original pool).
+
+**Pool Change:** The pool originally ran from `10.10.0.6` to `10.10.0.10`. It was narrowed to `10.10.0.8`-`10.10.0.10` so the static addresses of the Jellyfin LXC (`10.10.0.6`) and the PBS VM (`10.10.0.7`) cannot be leased to another client.

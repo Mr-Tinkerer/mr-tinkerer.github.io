@@ -13,7 +13,7 @@ This page documents the DHCP pool configuration within the `10.10.0.0/28` networ
 
 ## DHCP Pool Configuration
 
-The DHCP server hands out addresses in the range `10.10.0.6` - `10.10.0.10`, leaving lower addresses free for static assignments (router, Proxmox host, NAS).
+The DHCP server hands out addresses in the range `10.10.0.8`-`10.10.0.10`, leaving the rest of the subnet free for static assignments (router, Proxmox host, NAS, VMs). The range originally started at `10.10.0.6`; it was narrowed when the Jellyfin LXC (`10.10.0.6`) and the PBS VM (`10.10.0.7`) took static addresses. See [[Homelab/Logical/Home-network/Addressing-plan|Home Network Addressing Plan]].
 
 ## Limit/End Configuration Error
 

@@ -52,6 +52,13 @@ Local LLM inference on the laptop's RTX 5060: the prebuilt package, the `llama-s
 - [[Daily-driver-laptop/Llama-cpp/Index|Llama.cpp on Gigabyte Gaming A16 overview]]
 - [[Daily-driver-laptop/Llama-cpp/Local-AI-Model-Presets-and-Context-Tuning|Local AI model presets and context tuning]]
 
+# Open-WebUI
+
+The primary Open WebUI chat front-end for the laptop's `llama-server`, running as a Podman Quadlet. Its database is copied to the read-only instance on the Local-AI VM.
+
+- [[Daily-driver-laptop/Open-WebUI/Open-WebUI-glossary|Glossary]]
+- [[Daily-driver-laptop/Open-WebUI/Open-WebUI-configuration-on-Gigabyte-Gaming-A16|Open WebUI configuration on Gigabyte Gaming A16]]
+
 # Hermes
 
 The Hermes Agent desktop app, pointed at the local `llama-server` through a custom endpoint.

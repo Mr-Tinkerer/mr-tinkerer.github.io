@@ -58,4 +58,4 @@ systemctl --user enable --now Open-WebUI-DB-Sync.timer
 
 ## Open-WebUI Preferences
 
-Disable automatic follow-up generation in the interface settings to prevent the model from generating follow-up questions after each response.
+Interface settings (task model, disabled follow-up, tag, and autocomplete generation, llama.cpp provider, token usage filter) are configured on the primary instance. See [[Daily-driver-laptop/Open-WebUI/Open-WebUI-configuration-on-Gigabyte-Gaming-A16|Open WebUI Configuration on Gigabyte Gaming A16]].

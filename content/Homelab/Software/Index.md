@@ -17,6 +17,7 @@ This domain documents all software systems in the home lab, organized by type an
 Primary hypervisor managing all VMs and containers in the home lab.
 
 * [[Homelab/Software/Proxmox/Proxmox-installation|Proxmox Installation]]
+* [[Homelab/Software/Proxmox/Proxmox Backups to PBS on Proxmox Hypervisor|Proxmox Backups to PBS]]
 
 # Networking
 

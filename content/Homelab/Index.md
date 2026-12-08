@@ -38,6 +38,7 @@ Each entry is one VM running on the Proxmox hypervisor, bundling its guest OS's 
 - **Personal VM** (openSUSE) — See [[Homelab/Platform/Personal-VM/Index|Personal VM Index]] for overview and service details
 - **Local AI VM** (Fedora) — See [[Homelab/Platform/Local-AI-VM/Index|Local AI VM Index]] for overview and service details
 - **Arrrrgh VM** (Windows Server) — See [[Homelab/Platform/Arrrrgh-VM/Index|Arrrrgh VM Index]] for overview and service details
+- **PBS VM** (Proxmox Backup Server): See [[Homelab/Platform/PBS-VM/Index|PBS VM Index]] for overview and setup details
 
 ## Logical
 
